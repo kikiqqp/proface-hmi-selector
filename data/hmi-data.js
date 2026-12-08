@@ -1,5 +1,5 @@
 window.HMI_DATA = {
- "updated": "2026-12-08 13:22:17",
+ "updated": "2026-12-08 13:23:13",
  "sourceVersion": "5.02",
  "series": {
   "GP6000A": {
@@ -1327,6 +1327,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXGP6B40DI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6B40AI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -1462,6 +1476,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXGP6540WCDI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6540WCAI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -1600,6 +1628,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXGP6540TMDI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6540TMAI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -1738,6 +1780,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXGP6640TMDI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6640TMAI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -1876,6 +1932,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXGP6640WCDI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6640WCAI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -2014,6 +2084,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXGP6740TMDI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6740TMAI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -2152,6 +2236,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXGP6740WCDI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6740WCAI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -2286,6 +2384,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXGP6840WCDI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6840WCAI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -2424,6 +2536,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXGP6940WCDI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6940WCAI",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -2549,6 +2675,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP6300TAD",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -2673,6 +2807,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP6400TAD",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -2797,6 +2939,32 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP6500TAD",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6500TAA",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    },
+    {
+     "c": "PFXGP6500TADC",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源，塗層"
+    },
+    {
+     "c": "PFXGP6500TADFZ26",
+     "src": "S_OC_SPEC",
+     "st": "現行",
+     "n": "DC 電源，FZ26 版"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -2921,6 +3089,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP6500TMD",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6500TMA",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -3045,6 +3227,32 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP6600TAD",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6600TAA",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    },
+    {
+     "c": "PFXGP6600TADC",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源，塗層"
+    },
+    {
+     "c": "PFXGP6600TADFZ26",
+     "src": "S_OC_SPEC",
+     "st": "現行",
+     "n": "DC 電源，FZ26 版"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -3169,6 +3377,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP6600TMD",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP6600TMA",
+     "src": "S_MAN_GP6000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -3289,6 +3511,13 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGPH6400WAD",
+     "src": "S_MAN_GPH6000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -3398,6 +3627,13 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGPH6500WCD",
+     "src": "S_MAN_GPH6000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -3507,6 +3743,21 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXZCDADEXP1",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "n": "DC 電源轉接器（接自備顯示器）"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行",
+     "n": "搭配 DC 電源轉接器"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -3631,6 +3882,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5400WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -3758,6 +4023,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5500WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -3885,6 +4164,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5500TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -4012,6 +4305,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5600TAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -4139,6 +4446,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5600TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -4266,6 +4587,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5600WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -4393,6 +4728,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5660TPD",
+     "src": "S_DC_PFXSP5660TPD",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -4534,6 +4883,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5700TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -4661,6 +5024,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5700WCD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -4788,6 +5165,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5800WCD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B00",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -4916,6 +5307,21 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXZCDADEXP1",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "n": "DC 電源轉接器（接自備顯示器）"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行",
+     "n": "搭配 DC 電源轉接器"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -5043,6 +5449,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5400WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -5173,6 +5593,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5500WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -5303,6 +5737,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5500TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -5432,6 +5880,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5600TAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -5562,6 +6024,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5600TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -5692,6 +6168,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5600WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -5822,6 +6312,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5660TPD",
+     "src": "S_DC_PFXSP5660TPD",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -5966,6 +6470,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5700TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -6096,6 +6614,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5700WCD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -6226,6 +6758,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5800WCD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B10",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -6389,6 +6935,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXZCDADEXP1",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "n": "DC 電源轉接器（接自備顯示器）"
+    },
+    {
+     "c": "PFXSP5B40",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -6561,6 +7121,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5400WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B40",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -6736,6 +7310,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5500WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B40",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -6911,6 +7499,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5500TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B40",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -7086,6 +7688,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5600TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B40",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -7261,6 +7877,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5600WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B40",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -7436,6 +8066,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5B40",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5660TPD",
+     "src": "S_DC_PFXSP5660TPD",
+     "k": "Box",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -7623,6 +8267,20 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5700TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B40",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -7798,6 +8456,35 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXZCDADEXP1",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "n": "DC 電源轉接器（接自備顯示器）"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售",
+     "n": "搭配 DC 電源轉接器"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售",
+     "n": "搭配 DC 電源轉接器"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售",
+     "n": "搭配 DC 電源轉接器"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -7965,6 +8652,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5400WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -8135,6 +8848,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5500WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -8305,6 +9044,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5500TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -8474,6 +9239,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5600TAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -8644,6 +9435,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5600TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -8814,6 +9631,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5600WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -8984,6 +9827,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5660TPD",
+     "src": "S_DC_PFXSP5660TPD",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -9167,6 +10036,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5700TPD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -9337,6 +10232,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5700WCD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -9507,6 +10428,32 @@ window.HMI_DATA = {
      }
     ]
    },
+   "oc": [
+    {
+     "c": "PFXSP5800WCD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行"
+    },
+    {
+     "c": "PFXSP5B41",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXSP5B411",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    },
+    {
+     "c": "PFXSP5B412",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "已公告停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -9643,6 +10590,21 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5490WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行",
+     "n": "SP5000X 戶外型"
+    },
+    {
+     "c": "PFXSP5B90",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -9769,6 +10731,21 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5690WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行",
+     "n": "SP5000X 戶外型"
+    },
+    {
+     "c": "PFXSP5B90",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -9895,6 +10872,21 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSP5790WAD",
+     "src": "S_MAN_SP5000",
+     "k": "顯示模組",
+     "st": "現行",
+     "n": "SP5000X 戶外型"
+    },
+    {
+     "c": "PFXSP5B90",
+     "src": "S_MAN_SP5000",
+     "k": "Box",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -10013,6 +11005,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "GP4104G1D",
+     "src": "S_DC_GP4104G1D",
+     "st": "已停售"
+    },
+    {
+     "c": "GP4104W1D",
+     "src": "S_DC_GP4104W1D",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "no",
     "src": "S_RTC_SPEC",
@@ -10156,6 +11160,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "GP4105G1D",
+     "src": "S_DC_GP4105G1D",
+     "st": "已停售"
+    },
+    {
+     "c": "GP4105W1D",
+     "src": "S_DC_GP4105W1D",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "no",
     "src": "S_RTC_SPEC",
@@ -10299,6 +11315,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "GP4106G1D",
+     "src": "S_DC_GP4106G1D",
+     "st": "已停售"
+    },
+    {
+     "c": "GP4106W1D",
+     "src": "S_DC_GP4106W1D",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "no",
     "src": "S_RTC_SPEC",
@@ -10442,6 +11470,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "GP4107G1D",
+     "src": "S_DC_GP4107G1D",
+     "st": "已停售"
+    },
+    {
+     "c": "GP4107W1D",
+     "src": "S_DC_GP4107W1D",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "no",
     "src": "S_RTC_SPEC",
@@ -10580,6 +11620,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXGP4114T2D",
+     "src": "S_MAN_GP4000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "cond",
     "src": "S_GP4100_RTC|S_GPEX_CLOCK",
@@ -10709,6 +11756,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXGP4115T2D",
+     "src": "S_MAN_GP4000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "cond",
     "src": "S_GP4100_RTC|S_GPEX_CLOCK",
@@ -10834,6 +11888,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXGP4115T3D",
+     "src": "S_MAN_GP4000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "cond",
     "src": "S_GP4100_RTC|S_GPEX_CLOCK",
@@ -10954,6 +12015,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXGP4116T2D",
+     "src": "S_MAN_GP4000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "cond",
     "src": "S_GP4100_RTC|S_GPEX_CLOCK",
@@ -11079,6 +12147,13 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4201TAD",
+     "src": "S_MAN_GP4000",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -11221,6 +12296,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "PFXGM4201TAD",
+     "src": "S_OC_SPEC",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "no",
     "src": "S_RTC_SPEC|S_GPEX_CLOCK",
@@ -11357,6 +12439,13 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4201TADW",
+     "src": "S_MAN_GP4000",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -11496,6 +12585,13 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4203TAD",
+     "src": "S_MAN_GP4000",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -11642,6 +12738,26 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4301TAD",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP4301TADC",
+     "src": "S_MAN_GP4000",
+     "st": "已停售",
+     "n": "DC 電源，塗層"
+    },
+    {
+     "c": "PFXGP4301TADR",
+     "src": "S_MAN_GP4000",
+     "st": "已停售",
+     "n": "後裝型（GP4000R）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -11773,6 +12889,13 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F5.7A"
    },
+   "oc": [
+    {
+     "c": "PFXGM4301TAD",
+     "src": "S_GPEX_SUP",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "no",
     "src": "S_RTC_SPEC|S_GPEX_CLOCK",
@@ -11906,6 +13029,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -12035,6 +13159,18 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F5.7B"
    },
+   "oc": [
+    {
+     "c": "PFXGP4301TADW",
+     "src": "S_MAN_GP4000",
+     "st": "已停售"
+    },
+    {
+     "c": "PFXGP4301TADWC",
+     "src": "S_MAN_GP4000",
+     "n": "塗層版"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -12192,6 +13328,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4303TAD",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "DC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -12320,6 +13464,35 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4311HTAD",
+     "src": "S_MAN_GP4000",
+     "st": "現行"
+    },
+    {
+     "c": "PFXGP4311HTADER",
+     "src": "S_MAN_GP4000",
+     "st": "現行",
+     "n": "附緊急停止開關等版本"
+    },
+    {
+     "c": "PFXGP4311HTADERK",
+     "src": "S_MAN_GP4000",
+     "st": "現行",
+     "n": "附緊急停止開關等版本"
+    },
+    {
+     "c": "PFXGP4311HTADEYK",
+     "src": "S_MAN_GP4000",
+     "n": "手持型選配版本"
+    },
+    {
+     "c": "PFXGP4311HTADEGK",
+     "src": "S_MAN_GP4000",
+     "n": "手持型選配版本"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -12451,6 +13624,13 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4401WADW",
+     "src": "S_MAN_GP4000",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -12596,6 +13776,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "PFXGP4402WADW",
+     "src": "S_DC_PFXGP4402WADW",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -12734,6 +13921,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4401TAD",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP4401TADR",
+     "src": "S_MAN_GP4000",
+     "st": "已停售",
+     "n": "後裝型（GP4000R）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -12866,6 +14067,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "PFXGP4502WADW",
+     "src": "S_DC_PFXGP4502WADW",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -13004,6 +14212,38 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4501TAD",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP4501TAA",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "AC 電源"
+    },
+    {
+     "c": "PFXGP4501TADC",
+     "src": "S_MAN_GP4000",
+     "st": "已停售",
+     "n": "DC 電源，塗層"
+    },
+    {
+     "c": "PFXGP4501TAAC",
+     "src": "S_MAN_GP4000",
+     "st": "已停售",
+     "n": "AC 電源，塗層"
+    },
+    {
+     "c": "PFXGP4501TADR",
+     "src": "S_MAN_GP4000",
+     "st": "已停售",
+     "n": "後裝型（GP4000R）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -13142,6 +14382,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4501TMD",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP4501TMA",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -13272,6 +14526,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -13401,6 +14656,13 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F10.4A"
    },
+   "oc": [
+    {
+     "c": "PFXGP4501TADW",
+     "src": "S_MAN_GP4000",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -13559,6 +14821,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4503TAD",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "DC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -13691,6 +14961,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4521TAA",
+     "src": "S_MAN_GP4000",
+     "st": "現行",
+     "n": "AC 電源"
+    },
+    {
+     "c": "PFXGP4521TAD",
+     "src": "S_OC_SPEC",
+     "st": "現行",
+     "n": "DC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -13817,6 +15101,38 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4601TAD",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP4601TAA",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "AC 電源"
+    },
+    {
+     "c": "PFXGP4601TADC",
+     "src": "S_MAN_GP4000",
+     "st": "已停售",
+     "n": "DC 電源，塗層"
+    },
+    {
+     "c": "PFXGP4601TAAC",
+     "src": "S_MAN_GP4000",
+     "st": "已停售",
+     "n": "AC 電源，塗層"
+    },
+    {
+     "c": "PFXGP4601TADR",
+     "src": "S_MAN_GP4000",
+     "st": "已停售",
+     "n": "後裝型（GP4000R）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -13949,6 +15265,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4601TMD",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP4601TMA",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -14079,6 +15409,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -14205,6 +15536,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4603TAD",
+     "src": "S_MAN_GP4000",
+     "st": "已公告停售",
+     "n": "DC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -14337,6 +15676,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXGP4621TAD",
+     "src": "S_MAN_GP4000",
+     "st": "現行",
+     "n": "DC 電源"
+    },
+    {
+     "c": "PFXGP4621TAA",
+     "src": "S_MAN_GP4000",
+     "st": "現行",
+     "n": "AC 電源"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -14459,6 +15812,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "PFXGP4G01DNWLS",
+     "src": "S_DC_PFXGP4G01DNWLS",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP4G01_HW",
@@ -14590,6 +15950,14 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "PFXGM4B01D",
+     "src": "S_GM4000M_DS",
+     "st": "已停售",
+     "n": "背面模組"
+    }
+   ],
    "rtc": {
     "s": "no",
     "src": "S_GM4000M_DS",
@@ -14708,6 +16076,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6200WADE",
+     "src": "S_MAN_ST6000",
+     "st": "已公告停售",
+     "n": "GP-Pro EX 版（PFXST6200WAD 為 BLUE 版，不能用 GP-Pro EX）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -14843,6 +16219,14 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F5.7C"
    },
+   "oc": [
+    {
+     "c": "PFXST6300TADE",
+     "src": "S_MAN_ST6000",
+     "st": "現行",
+     "n": "GP-Pro EX 版"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -14967,6 +16351,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6400WADE",
+     "src": "S_MAN_ST6000",
+     "st": "已公告停售",
+     "n": "GP-Pro EX 版（PFXST6400WAD 為 BLUE 版，不能用 GP-Pro EX）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -15099,6 +16491,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6500WADE",
+     "src": "S_MAN_ST6000",
+     "st": "已公告停售",
+     "n": "GP-Pro EX 版（PFXST6500WAD 為 BLUE 版，不能用 GP-Pro EX）"
+    },
+    {
+     "c": "PFXST6500WADE01",
+     "src": "S_ST6000_EN",
+     "st": "現行",
+     "n": "DNV 船級認證版；原廠未寫 GP-Pro EX 對應機種，依尺寸推定"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -15234,6 +16640,14 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F10.4B"
    },
+   "oc": [
+    {
+     "c": "PFXST6500TADE",
+     "src": "S_MAN_ST6000",
+     "st": "現行",
+     "n": "GP-Pro EX 版"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -15359,6 +16773,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6600WADE",
+     "src": "S_MAN_ST6000",
+     "st": "已公告停售",
+     "n": "GP-Pro EX 版（PFXST6600WAD 為 BLUE 版，不能用 GP-Pro EX）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -15491,6 +16913,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6600WADE01",
+     "src": "S_OC_SPEC",
+     "st": "現行",
+     "n": "GP-Pro EX 客製版（ATEX）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -15618,6 +17048,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6700WADE",
+     "src": "S_MAN_ST6000",
+     "st": "已公告停售",
+     "n": "GP-Pro EX 版（PFXST6700WAD 為 BLUE 版，不能用 GP-Pro EX）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -15744,6 +17182,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6200AWADI",
+     "src": "S_ST6000_EN",
+     "st": "即將上市",
+     "n": "第二代；原廠產品線頁標 Coming Soon，規格頁尚未上線"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -15841,6 +17287,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6400AWADI",
+     "src": "S_ST6000_EN",
+     "st": "即將上市",
+     "n": "第二代；原廠產品線頁標 Coming Soon，規格頁尚未上線"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -15938,6 +17392,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6500AWADI",
+     "src": "S_ST6000_EN",
+     "st": "即將上市",
+     "n": "第二代；原廠產品線頁標 Coming Soon，規格頁尚未上線"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -16035,6 +17497,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6600AWADI",
+     "src": "S_ST6000_EN",
+     "st": "即將上市",
+     "n": "第二代；原廠產品線頁標 Coming Soon，規格頁尚未上線"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -16132,6 +17602,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXST6700AWADI",
+     "src": "S_ST6000_EN",
+     "st": "即將上市",
+     "n": "第二代；原廠產品線頁標 Coming Soon，規格頁已上線"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_SPEC_ST6700AWADI|S_USER_RTC",
@@ -16232,6 +17710,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSTM6200WADE",
+     "src": "S_MAN_STM6000",
+     "st": "現行",
+     "n": "GP-Pro EX 版（PFXSTM6200WAD 為 BLUE 版）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -16351,6 +17837,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSTM6400WADE",
+     "src": "S_MAN_STM6000",
+     "st": "現行",
+     "n": "GP-Pro EX 版（PFXSTM6400WAD 為 BLUE 版）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -16470,6 +17964,14 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSTM6B00DE",
+     "src": "S_MAN_STM6000",
+     "st": "現行",
+     "n": "GP-Pro EX 版 Gateway Box（PFXSTM6B00D 為 BLUE 版）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_SPEC_STM6B00DE",
@@ -16587,6 +18089,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXSTC6300TADDKE",
+     "src": "S_MAN_STC6000",
+     "st": "現行",
+     "n": "DIO 汲入（Sink）"
+    },
+    {
+     "c": "PFXSTC6300TADDCE",
+     "src": "S_MAN_STC6000",
+     "st": "現行",
+     "n": "DIO 源出（Source）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -16708,6 +18224,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXET6400WAD",
+     "src": "S_MAN_ET6000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -16830,6 +18353,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXET6400WAD01",
+     "src": "S_OC_SPEC",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -16953,6 +18483,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXET6500WAD",
+     "src": "S_MAN_ET6000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -17075,6 +18612,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXET6500WAD01",
+     "src": "S_OC_SPEC",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -17198,6 +18742,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXET6600WAD",
+     "src": "S_MAN_ET6000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -17321,6 +18872,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXET6700WAD",
+     "src": "S_MAN_ET6000",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -17439,6 +18997,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXET5400WAD",
+     "src": "S_OC_SPEC",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -17550,6 +19115,13 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "oc": [
+    {
+     "c": "PFXET5500WAD",
+     "src": "S_OC_SPEC",
+     "st": "現行"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -17662,6 +19234,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXLM4201TADAK",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "汲入（Sink）"
+    },
+    {
+     "c": "PFXLM4201TADAC",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "源出（Source）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -17789,6 +19375,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXLM4201TADDK",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "汲入（Sink）"
+    },
+    {
+     "c": "PFXLM4201TADDC",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "源出（Source）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -17916,6 +19516,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXLM4301TADAK",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "汲入（Sink）"
+    },
+    {
+     "c": "PFXLM4301TADAC",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "源出（Source）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -18043,6 +19657,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXLM4301TADDK",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "汲入（Sink）"
+    },
+    {
+     "c": "PFXLM4301TADDC",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "源出（Source）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -18170,6 +19798,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXLM4B01DAK",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "汲入（Sink）"
+    },
+    {
+     "c": "PFXLM4B01DAC",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "源出（Source）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -18288,6 +19930,20 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [
+    {
+     "c": "PFXLM4B01DDK",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "汲入（Sink）"
+    },
+    {
+     "c": "PFXLM4B01DDC",
+     "src": "S_MAN_LT4000M",
+     "st": "已停售",
+     "n": "源出（Source）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -18409,6 +20065,14 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "PFXGE4401WAD",
+     "src": "S_OC_SPEC",
+     "st": "已停售",
+     "n": "型號開頭是 GE，不是 GC"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_RTC_SPEC",
@@ -18529,6 +20193,14 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "PFXGE4408WAD",
+     "src": "S_OC_SPEC",
+     "st": "已停售",
+     "n": "型號開頭是 GE，不是 GC"
+    }
+   ],
    "rtc": {
     "s": "cond",
     "src": "S_USER_RTC",
@@ -18645,6 +20317,14 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "PFXGE4501WAD",
+     "src": "S_OC_SPEC",
+     "st": "已停售",
+     "n": "型號開頭是 GE，不是 GC"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -18758,6 +20438,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3200-A1-D24",
+     "src": "S_DC_AGP3200_A1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -18887,6 +20574,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3200-T1-D24",
+     "src": "S_DC_AGP3200_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -19021,6 +20715,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -19142,6 +20837,14 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300H-L1-D24-＊＊＊-＊＊＊",
+     "src": "S_DC_AGP3300H_L1_D24_xxx_xxx",
+     "st": "已停售",
+     "n": "後段 ＊＊＊ 為選配代碼（依開關、線長等組合）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -19268,6 +20971,14 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300H-S1-D24-＊＊＊-＊＊＊",
+     "src": "S_DC_AGP3300H_S1_D24_xxx_xxx",
+     "st": "已停售",
+     "n": "後段 ＊＊＊ 為選配代碼（依開關、線長等組合）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -19400,6 +21111,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-L1-D24",
+     "src": "S_DC_AGP3300_L1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -19557,6 +21275,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-L1-D24-CA1M",
+     "src": "S_DC_AGP3300_L1_D24_CA1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -19702,6 +21427,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-L1-D24-D81C",
+     "src": "S_DC_AGP3300_L1_D24_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3300-L1-D24-D81K",
+     "src": "S_DC_AGP3300_L1_D24_D81K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -19858,6 +21595,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-L1-D24-FN1M",
+     "src": "S_DC_AGP3300_L1_D24_FN1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -20009,6 +21753,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-S1-D24",
+     "src": "S_DC_AGP3300_S1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -20166,6 +21917,12 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-S1-D24-CA1M",
+     "src": "S_GP3000_JP_HW"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -20298,6 +22055,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-S1-D24-D81C",
+     "src": "S_DC_AGP3300_S1_D24_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3300-S1-D24-D81K",
+     "src": "S_DC_AGP3300_S1_D24_D81K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -20454,6 +22223,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-T1-D24-CA1M",
+     "src": "S_DC_AGP3300_T1_D24_CA1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -20606,6 +22382,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-T1-D24-D81C",
+     "src": "S_DC_AGP3300_T1_D24_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3300-T1-D24-D81K",
+     "src": "S_DC_AGP3300_T1_D24_D81K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -20757,6 +22545,12 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-T1-D24-FN1M",
+     "src": "S_GP3000_JP_HW"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -20884,6 +22678,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3300-T1-D24",
+     "src": "S_DC_AGP3300_T1_D24",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3300-U1-D24",
+     "src": "S_DC_AGP3300_U1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -21042,6 +22848,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3301-L1-D24",
+     "src": "S_DC_AGP3301_L1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -21183,6 +22996,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3301-S1-D24",
+     "src": "S_DC_AGP3301_S1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -21328,6 +23148,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3302-B1-D24",
+     "src": "S_DC_AGP3302_B1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -21469,6 +23296,14 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3310H-T1-D24-＊＊＊-＊＊＊",
+     "src": "S_DC_AGP3310H_T1_D24_xxx_xxx",
+     "st": "已停售",
+     "n": "後段 ＊＊＊ 為選配代碼（依開關、線長等組合）"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -21599,6 +23434,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3310-T1-D24",
+     "src": "S_DC_AGP3310_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -21742,6 +23584,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3360-T1-D24",
+     "src": "S_DC_AGP3360_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -21889,6 +23738,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3400-S1-D24",
+     "src": "S_DC_AGP3400_S1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -22041,6 +23897,12 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3400-S1-D24-CA1M",
+     "src": "S_GPEX_SUP"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -22168,6 +24030,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3400-S1-D24-D81C",
+     "src": "S_DC_AGP3400_S1_D24_D81C",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -22308,6 +24177,12 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3400-T1-D24",
+     "src": "S_GP3000_HW06|S_GPEX_SUP"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -22435,6 +24310,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3400-T1-D24-CA1M",
+     "src": "S_DC_AGP3400_T1_D24_CA1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -22576,6 +24458,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3400-T1-D24-D81C",
+     "src": "S_DC_AGP3400_T1_D24_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3400-T1-D24-D81K",
+     "src": "S_DC_AGP3400_T1_D24_D81K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -22722,6 +24616,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3400-T1-D24-FN1M",
+     "src": "S_DC_AGP3400_T1_D24_FN1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -22860,6 +24761,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3450-T1-D24",
+     "src": "S_DC_AGP3450_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -23007,6 +24915,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3500-L1-D24",
+     "src": "S_DC_AGP3500_L1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -23154,6 +25069,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3500-L1-D24-D81C",
+     "src": "S_DC_AGP3500_L1_D24_D81C",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -23289,6 +25211,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3500-S1-AF",
+     "src": "S_DC_AGP3500_S1_AF",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-S1-D24",
+     "src": "S_DC_AGP3500_S1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -23454,6 +25388,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3500-S1-AF-CA1M",
+     "src": "S_GPEX_SUP"
+    },
+    {
+     "c": "AGP3500-S1-D24-CA1M",
+     "src": "S_GPEX_SUP"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -23575,6 +25519,28 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3500-S1-AF-D81C",
+     "src": "S_DC_AGP3500_S1_AF_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-S1-AF-D81K",
+     "src": "S_DC_AGP3500_S1_AF_D81K",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-S1-D24-D81C",
+     "src": "S_DC_AGP3500_S1_D24_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-S1-D24-D81K",
+     "src": "S_DC_AGP3500_S1_D24_D81K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -23728,6 +25694,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3500-T1-AF",
+     "src": "S_DC_AGP3500_T1_AF",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-T1-D24",
+     "src": "S_DC_AGP3500_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -23894,6 +25872,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3500-T1-AF-CA1M",
+     "src": "S_DC_AGP3500_T1_AF_CA1M",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-T1-D24-CA1M",
+     "src": "S_DC_AGP3500_T1_D24_CA1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -24042,6 +26032,28 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3500-T1-AF-D81C",
+     "src": "S_DC_AGP3500_T1_AF_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-T1-AF-D81K",
+     "src": "S_DC_AGP3500_T1_AF_D81K",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-T1-D24-D81C",
+     "src": "S_DC_AGP3500_T1_D24_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-T1-D24-D81K",
+     "src": "S_DC_AGP3500_T1_D24_D81K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -24204,6 +26216,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3500-T1-AF-FN1M",
+     "src": "S_DC_AGP3500_T1_AF_FN1M",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3500-T1-D24-FN1M",
+     "src": "S_DC_AGP3500_T1_D24_FN1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -24352,6 +26376,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3510-T1-AF",
+     "src": "S_DC_AGP3510_T1_AF",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -24498,6 +26529,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3510-T1-AF-CA1M",
+     "src": "S_DC_AGP3510_T1_AF_CA1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -24636,6 +26674,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3550-T1-AF",
+     "src": "S_DC_AGP3550_T1_AF",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -24776,6 +26821,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3560-T1-AF",
+     "src": "S_DC_AGP3560_T1_AF",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -24917,6 +26969,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3600-T1-AF",
+     "src": "S_DC_AGP3600_T1_AF",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3600-T1-D24",
+     "src": "S_DC_AGP3600_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -25096,6 +27160,28 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3600-T1-AF-D81C",
+     "src": "S_DC_AGP3600_T1_AF_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3600-T1-AF-D81K",
+     "src": "S_DC_AGP3600_T1_AF_D81K",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3600-T1-D24-D81C",
+     "src": "S_DC_AGP3600_T1_D24_D81C",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3600-T1-D24-D81K",
+     "src": "S_DC_AGP3600_T1_D24_D81K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -25255,6 +27341,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3600-T1-AF-FN1M",
+     "src": "S_DC_AGP3600_T1_AF_FN1M",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3600-T1-D24-FN1M",
+     "src": "S_DC_AGP3600_T1_D24_FN1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -25396,6 +27494,23 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3600-T1-AF-CA1M",
+     "src": "S_DC_AGP3600_T1_AF_CA1M",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3600-T1-D24-CA1M",
+     "src": "S_DC_AGP3600_T1_D24_CA1M",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3600-U1-D24-CA1M",
+     "src": "S_DC_AGP3600_U1_D24_CA1M",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -25547,6 +27662,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3650-T1-AF",
+     "src": "S_DC_AGP3650_T1_AF",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3650-U1-D24",
+     "src": "S_DC_AGP3650_U1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -25700,6 +27827,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AGP3750-T1-AF",
+     "src": "S_DC_AGP3750_T1_AF",
+     "st": "已停售"
+    },
+    {
+     "c": "AGP3750-T1-D24",
+     "src": "S_DC_AGP3750_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP3000_WCI|S_GP3000_SP5",
@@ -25837,6 +27976,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "LT3201-A1-D24-C",
+     "src": "S_DC_LT3201_A1_D24_C",
+     "st": "已停售"
+    },
+    {
+     "c": "LT3201-A1-D24-K",
+     "src": "S_DC_LT3201_A1_D24_K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_LT3000_WCI",
@@ -25973,6 +28124,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "LT3300-L1-D24-C",
+     "src": "S_DC_LT3300_L1_D24_C",
+     "st": "已停售"
+    },
+    {
+     "c": "LT3300-L1-D24-K",
+     "src": "S_DC_LT3300_L1_D24_K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_LT3000_WCI",
@@ -26114,6 +28277,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "LT3300-S1-D24-C",
+     "src": "S_DC_LT3300_S1_D24_C",
+     "st": "已停售"
+    },
+    {
+     "c": "LT3300-S1-D24-K",
+     "src": "S_DC_LT3300_S1_D24_K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_LT3000_WCI",
@@ -26255,6 +28430,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "LT3300-T1-D24-C",
+     "src": "S_DC_LT3300_T1_D24_C",
+     "st": "已停售"
+    },
+    {
+     "c": "LT3300-T1-D24-K",
+     "src": "S_DC_LT3300_T1_D24_K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_LT3000_WCI",
@@ -26391,6 +28578,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "LT3301-L1-D24-C",
+     "src": "S_DC_LT3301_L1_D24_C",
+     "st": "已停售"
+    },
+    {
+     "c": "LT3301-L1-D24-K",
+     "src": "S_DC_LT3301_L1_D24_K",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_LT3000_WCI",
@@ -26536,6 +28735,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3201-A1-D24",
+     "src": "S_DC_AST3201_A1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_ST3000_WCI",
@@ -26667,6 +28873,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3211-A1-D24",
+     "src": "S_DC_AST3211_A1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_ST3000_WCI",
@@ -26798,6 +29011,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3301-B1-D24",
+     "src": "S_DC_AST3301_B1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_ST3000_WCI",
@@ -26935,6 +29155,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3301-S1-D24",
+     "src": "S_DC_AST3301_S1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_ST3000_WCI",
@@ -27072,6 +29299,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3301-T1-D24",
+     "src": "S_DC_AST3301_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_ST3000_WCI",
@@ -27215,6 +29449,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3302-B1-D24",
+     "src": "S_DC_AST3302_B1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_ST3000_WCI",
@@ -27358,6 +29599,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3401-T1-D24",
+     "src": "S_DC_AST3401_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_ST3000_WCI",
@@ -27495,6 +29743,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3501-C1-AF",
+     "src": "S_DC_AST3501_C1_AF",
+     "st": "已停售"
+    },
+    {
+     "c": "AST3501-C1-D24",
+     "src": "S_DC_AST3501_C1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_ST3000_WCI",
@@ -27650,6 +29910,18 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3501-T1-AF",
+     "src": "S_DC_AST3501_T1_AF",
+     "st": "已停售"
+    },
+    {
+     "c": "AST3501-T1-D24",
+     "src": "S_DC_AST3501_T1_D24",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_ST3000_WCI",
@@ -27804,6 +30076,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3301W-B1-D24",
+     "src": "S_ST3000_UM_3P",
+     "n": "原廠規格頁查無，型號見 ST3000 系列使用手冊"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -27921,6 +30200,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3301W-S1-D24",
+     "src": "S_ST3000_UM_3P",
+     "n": "原廠規格頁查無，型號見 ST3000 系列使用手冊"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -28038,6 +30324,13 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [
+    {
+     "c": "AST3501W-T1-D24",
+     "src": "S_ST3000_UM_3P",
+     "n": "原廠規格頁查無，型號見 ST3000 系列使用手冊"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -28153,6 +30446,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [],
    "rtc": {
     "s": "unknown",
     "src": "S_USER_RTC",
@@ -28254,6 +30548,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "unknown",
     "src": "S_USER_RTC",
@@ -28390,6 +30685,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -28535,6 +30831,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -28682,6 +30979,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -28829,6 +31127,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -28976,6 +31275,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -29123,6 +31423,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -29270,6 +31571,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -29417,6 +31719,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -29565,6 +31868,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -29712,6 +32016,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -29859,6 +32164,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -30006,6 +32312,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -30153,6 +32460,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "oc": [],
    "rtc": {
     "s": "yes",
     "src": "S_USER_RTC",
@@ -30273,6 +32581,13 @@ window.HMI_DATA = {
     "to": "AGP-3300L、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2300-LG41-24V",
+     "src": "S_DC_GP2300_LG41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2300_UM|S_GP2300_WCI",
@@ -30416,6 +32731,13 @@ window.HMI_DATA = {
     "to": "AGP-3300S、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2300-SC41-24V",
+     "src": "S_DC_GP2300_SC41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2300_UM|S_GP2300_WCI",
@@ -30547,6 +32869,13 @@ window.HMI_DATA = {
     "to": "AGP-3300T、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2300-TC41-24V",
+     "src": "S_DC_GP2300_TC41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2300_UM|S_GP2300_WCI",
@@ -30674,6 +33003,13 @@ window.HMI_DATA = {
     "to": "AST-3301B、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2301-LG41-24V",
+     "src": "S_DC_GP2301_LG41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2300_UM|S_GP2300_WCI",
@@ -30807,6 +33143,13 @@ window.HMI_DATA = {
     "to": "AST-3301S、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2301-SC41-24V",
+     "src": "S_DC_GP2301_SC41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2300_UM|S_GP2300_WCI",
@@ -30940,6 +33283,13 @@ window.HMI_DATA = {
     "to": "AST-3301S、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2301-TC41-24V",
+     "src": "S_DC_GP2301_TC41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2300_UM|S_GP2300_WCI",
@@ -31083,6 +33433,13 @@ window.HMI_DATA = {
     "to": "AGP-3400T、GP-4401T",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2400-TC41-24V",
+     "src": "S_DC_GP2400_TC41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2500_WCI",
@@ -31214,6 +33571,13 @@ window.HMI_DATA = {
     "to": "AGP-3500L、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2500-LG41-24V",
+     "src": "S_DC_GP2500_LG41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2500_WCI",
@@ -31364,6 +33728,13 @@ window.HMI_DATA = {
     "to": "AGP-3500S、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2500-SC41-24V",
+     "src": "S_DC_GP2500_SC41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2500_WCI",
@@ -31520,6 +33891,13 @@ window.HMI_DATA = {
     "to": "AGP-3500T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）；視訊視窗（V-tag）無法轉換",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2500-TC11",
+     "src": "S_DC_GP2500_TC11",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2500_WCI",
@@ -31676,6 +34054,13 @@ window.HMI_DATA = {
     "to": "AGP-3500T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）；視訊視窗（V-tag）無法轉換",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2500-TC41-24V",
+     "src": "S_DC_GP2500_TC41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2500_WCI",
@@ -31832,6 +34217,13 @@ window.HMI_DATA = {
     "to": "AGP-3600T、GP-4601T（類比觸控）、GP-4601T（矩陣式觸控）；視訊視窗（V-tag）無法轉換",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2600-TC11",
+     "src": "S_DC_GP2600_TC11",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2500_WCI",
@@ -31977,6 +34369,13 @@ window.HMI_DATA = {
     "to": "AGP-3600T、GP-4601T（類比觸控）、GP-4601T（矩陣式觸控）；視訊視窗（V-tag）無法轉換",
     "src": "S_CONV_GP2000"
    },
+   "oc": [
+    {
+     "c": "GP2600-TC41-24V",
+     "src": "S_DC_GP2600_TC41_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP2500_WCI",
@@ -32118,6 +34517,12 @@ window.HMI_DATA = {
     "to": "AST-3302B、GP-4301TW、GP-4301TM、GP-4301T",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP37W2-BG41-24V",
+     "src": "S_R_GP37W2"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP37W2_UM",
@@ -32253,6 +34658,13 @@ window.HMI_DATA = {
     "to": "AST-3501C、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP470-EG11",
+     "src": "S_DC_GP470_EG11",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
@@ -32392,6 +34804,13 @@ window.HMI_DATA = {
     "to": "AST-3501C、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP470-EG21-24VP",
+     "src": "S_DC_GP470_EG21_24VP",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
@@ -32531,6 +34950,13 @@ window.HMI_DATA = {
     "to": "AST-3501C、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP470-EG31-24V",
+     "src": "S_DC_GP470_EG31_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
@@ -32670,6 +35096,13 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP570-SC11",
+     "src": "S_DC_GP570_SC11",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
@@ -32810,6 +35243,13 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP570-SC21-24VP",
+     "src": "S_DC_GP570_SC21_24VP",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
@@ -32950,6 +35390,13 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP570-SC31-24V",
+     "src": "S_DC_GP570_SC31_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
@@ -33090,6 +35537,13 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP570-TC11",
+     "src": "S_DC_GP570_TC11",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
@@ -33230,6 +35684,13 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP570-TC21-24VP",
+     "src": "S_DC_GP570_TC21_24VP",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
@@ -33370,6 +35831,13 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP570-TC31-24V",
+     "src": "S_DC_GP570_TC31_24V",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
@@ -33510,6 +35978,13 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "oc": [
+    {
+     "c": "GP571-TC11",
+     "src": "S_DC_GP571_TC11",
+     "st": "已停售"
+    }
+   ],
    "rtc": {
     "s": "yes",
     "src": "S_GP470_UM",
