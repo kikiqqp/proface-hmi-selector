@@ -244,3 +244,20 @@ S_GP2300_WCI,GP2300 安裝說明：注意事項（電池）,https://proface.com/
 S_GP2500_WCI,GP2500／2600 安裝說明：注意事項（鋰電池備份內部時鐘）,https://proface.com/media/48991
 S_GP470_UM,GP-470／570 系列使用手冊（時鐘精度）,https://proface.com/media/47008
 S_GP37W2_UM,GP-37W2 使用手冊（鋰電池注意事項）,https://proface.com/media/49070
+S_MAN_GP6000,GP-Pro EX 手冊 1.3.1 GP6000 系列支援機種與型式,https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_gp6000.htm
+S_MAN_GPH6000,GP-Pro EX 手冊 1.3.2 GPH6000 系列支援機種與型式,https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_gph6000.htm
+S_MAN_SP5000,GP-Pro EX 手冊 1.3.3 SP5000 系列支援機種與型式（顯示模組、Box、DC 電源轉接器）,https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_sp5000.htm
+S_MAN_GP4000,GP-Pro EX 手冊 1.3.4 GP4000 系列支援機種與型式（含 GP4100、GP4000R 後裝型、GP4000H）,https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_gp4000.htm
+S_MAN_LT4000M,GP-Pro EX 手冊 1.3.5 LT4000 系列支援機種與型式,https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_lt4000m.htm
+S_MAN_ST6000,GP-Pro EX 手冊 1.3.7 ST6000 系列支援機種與型式（只列 GP-Pro EX 版 DE 結尾）,https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_st6000.htm
+S_MAN_STC6000,GP-Pro EX 手冊 1.3.8 STC6000 系列支援機種與型式,https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_stc6000.htm
+S_MAN_STM6000,GP-Pro EX 手冊 1.3.9 STM6000 系列支援機種與型式,https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_stm6000.htm
+S_MAN_ET6000,GP-Pro EX 手冊 1.3.10 ET6000 系列支援機種與型式,https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_et6000.htm
+S_GPEX_SUP,GP-Pro EX 支援機種與版本（英文，含 GP3000、GP4000M 舊型號）,https://www.proface.com/en-us/product/soft/gpproex/supported_models
+S_GP3000_HW06,GP3000 Series 硬體手冊 2006 年版（使用者提供 agp3300_e.pdf，GP3000 機種型號表）,
+S_GP3000_JP_HW,GP3000 系列硬體手冊（日文，含機種名稱與型號對照）,https://www.proface.com/media/58748
+S_OC_SPEC,原廠產品規格頁（各型號網址為 www.proface.com/en/product/spec/型號）,https://www.proface.com/en/product/spec/PFXST6700WAD
+S_ST6000_EN,ST6000 系列產品線（英文頁，含第二代、GP-Pro EX 版、ATEX、塗層版）,https://www.proface.com/en/product/hmi/st6000/lineup
+S_ST3000_UM_3P,ST3000 系列使用手冊（簡中，第三方網站轉載，原廠規格頁查無）,https://img.jdzj.com/UserDocument/mallpic/770760526/dn/zl10048.pdf
+S_SPEC_ST6700AWADI,PFXST6700AWADI 原廠規格頁（ST6000 第二代 15 吋：內建即時時鐘、電池可換、裝置記憶體 4 GB）,https://www.proface.com/en/product/spec/PFXST6700AWADI
+S_SPEC_STM6B00DE,PFXSTM6B00DE 原廠規格頁（STM-6B00 GP-Pro EX 版：應用記憶體 64 MB、備份 320 KB、內建即時時鐘、電池可由使用者更換）,https://www.proface.com/en/product/spec/PFXSTM6B00DE
