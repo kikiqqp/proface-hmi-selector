@@ -70,8 +70,8 @@ def num(v, where, field):
 
 def make_matcher(r):
     kind, values = r.get("比對方式", "全部") or "全部", [x.strip() for x in r.get("比對值", "").split("|") if x.strip()]
-    if kind not in ("全部", "完全相同", "開頭", "XML群組"):
-        errors.append(f"{r['_where']}：比對方式只能是 全部／完全相同／開頭／XML群組（{kind}）")
+    if kind not in ("全部", "完全相同", "開頭", "XML群組", "離線名稱"):
+        errors.append(f"{r['_where']}：比對方式只能是 全部／完全相同／開頭／XML群組／離線名稱（{kind}）")
     return {"series": r.get("系列", ""), "kind": kind, "values": values}
 
 
@@ -84,6 +84,8 @@ def matches(mt, m):
         return any(m["name"].startswith(v) for v in mt["values"])
     if mt["kind"] == "XML群組":
         return m["group"] in mt["values"]
+    if mt["kind"] == "離線名稱":
+        return (m.get("offlineName") or "") in mt["values"]
     return True
 
 
@@ -266,14 +268,31 @@ def build(check_only=False):
                 rv["n"] = r["備註"]
             rtcrules.append({"m": make_matcher(r), "rt": rv, "where": r["_where"]})
 
+    # 原廠訂購型號（選用檔案）：一個 GP-Pro EX 機種可對應多個訂購型號，依檔案順序排列，第一個為主要型號
+    ocrules = []
+    if (CSV_DIR / "ordercodes.csv").exists():
+        for r in read_csv("ordercodes.csv"):
+            w = r["_where"]
+            if not r.get("訂購型號"):
+                errors.append(f"{w}：訂購型號不可空白")
+            if not r.get("來源"):
+                errors.append(f"{w}：來源不可空白")
+            if r.get("銷售狀態", "") not in ("", "現行", "已公告停售", "已停售", "即將上市"):
+                errors.append(f"{w}：銷售狀態只能是 現行／已公告停售／已停售／即將上市 或空白")
+            oc = {"c": r.get("訂購型號", ""), "src": r.get("來源", "")}
+            for key, col in (("k", "用途"), ("st", "銷售狀態"), ("n", "說明")):
+                if r.get(col):
+                    oc[key] = r[col]
+            ocrules.append({"m": make_matcher(r), "oc": oc, "where": w})
+
     # 檢查來源代號與系列代號
-    for group, items in (("功能", frules), ("開口", crules), ("替換", rrules), ("特殊開關", srules), ("傳輸線", cbrules), ("停售", drules), ("軟體", swrules), ("記憶體", mrules), ("時鐘", rtcrules)):
+    for group, items in (("功能", frules), ("開口", crules), ("替換", rrules), ("特殊開關", srules), ("傳輸線", cbrules), ("停售", drules), ("軟體", swrules), ("記憶體", mrules), ("時鐘", rtcrules), ("訂購型號", ocrules)):
         for it in items:
             if it["m"]["series"] and it["m"]["series"] not in series:
                 errors.append(f"{it['where']}：系列代號 {it['m']['series']} 不在 series.csv")
             srcs = it.get("src") or [x for x in [it.get("c", {}).get("src"), it.get("r", {}).get("src")] if x]
             srcs = [y for x in srcs for y in split_src(x)] + split_src(it.get("cb", {}).get("src", ""))
-            srcs += split_src(it.get("d", {}).get("src", "")) + split_src(it.get("v", {}).get("src", "")) + split_src(it.get("rt", {}).get("src", ""))
+            srcs += split_src(it.get("d", {}).get("src", "")) + split_src(it.get("v", {}).get("src", "")) + split_src(it.get("rt", {}).get("src", "")) + split_src(it.get("oc", {}).get("src", ""))
             for s in srcs:
                 if s not in sources:
                     errors.append(f"{it['where']}：來源代號 {s} 不在 sources.csv")
@@ -349,10 +368,16 @@ def build(check_only=False):
             if matches(it["m"], m):
                 used.add(("rt", i))
                 rtc = it["rt"]
-        mm = dict(m, rtc=rtc, memWeb=memw, features=feats, featureSrc=fsrc, cutout=cut, replace=reps, switches=sws, cable=cable, discon=disc, soft=soft)
+        ocs = []
+        for i, it in enumerate(ocrules):
+            if matches(it["m"], m):
+                used.add(("oc", i))
+                if it["oc"]["c"] not in [x["c"] for x in ocs]:
+                    ocs.append(it["oc"])
+        mm = dict(m, oc=ocs, rtc=rtc, memWeb=memw, features=feats, featureSrc=fsrc, cutout=cut, replace=reps, switches=sws, cable=cable, discon=disc, soft=soft)
         models.append(mm)
 
-    for tag, items in (("f", frules), ("c", crules), ("r", rrules), ("s", srules), ("cb", cbrules), ("d", drules), ("sw", swrules), ("mw", mrules), ("rt", rtcrules)):
+    for tag, items in (("f", frules), ("c", crules), ("r", rrules), ("s", srules), ("cb", cbrules), ("d", drules), ("sw", swrules), ("mw", mrules), ("rt", rtcrules), ("oc", ocrules)):
         for i, it in enumerate(items):
             if (tag, i) not in used:
                 print(f"提醒：{it['where']} 沒有對應到任何機種")
