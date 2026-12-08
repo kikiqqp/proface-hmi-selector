@@ -1,5 +1,5 @@
 window.HMI_DATA = {
- "updated": "2026-11-26 17:08:10",
+ "updated": "2026-12-08 13:22:17",
  "sourceVersion": "5.02",
  "series": {
   "GP6000A": {
@@ -1193,6 +1193,74 @@ window.HMI_DATA = {
   "S_GP37W2_UM": {
    "title": "GP-37W2 使用手冊（鋰電池注意事項）",
    "url": "https://proface.com/media/49070"
+  },
+  "S_MAN_GP6000": {
+   "title": "GP-Pro EX 手冊 1.3.1 GP6000 系列支援機種與型式",
+   "url": "https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_gp6000.htm"
+  },
+  "S_MAN_GPH6000": {
+   "title": "GP-Pro EX 手冊 1.3.2 GPH6000 系列支援機種與型式",
+   "url": "https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_gph6000.htm"
+  },
+  "S_MAN_SP5000": {
+   "title": "GP-Pro EX 手冊 1.3.3 SP5000 系列支援機種與型式（顯示模組、Box、DC 電源轉接器）",
+   "url": "https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_sp5000.htm"
+  },
+  "S_MAN_GP4000": {
+   "title": "GP-Pro EX 手冊 1.3.4 GP4000 系列支援機種與型式（含 GP4100、GP4000R 後裝型、GP4000H）",
+   "url": "https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_gp4000.htm"
+  },
+  "S_MAN_LT4000M": {
+   "title": "GP-Pro EX 手冊 1.3.5 LT4000 系列支援機種與型式",
+   "url": "https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_lt4000m.htm"
+  },
+  "S_MAN_ST6000": {
+   "title": "GP-Pro EX 手冊 1.3.7 ST6000 系列支援機種與型式（只列 GP-Pro EX 版 DE 結尾）",
+   "url": "https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_st6000.htm"
+  },
+  "S_MAN_STC6000": {
+   "title": "GP-Pro EX 手冊 1.3.8 STC6000 系列支援機種與型式",
+   "url": "https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_stc6000.htm"
+  },
+  "S_MAN_STM6000": {
+   "title": "GP-Pro EX 手冊 1.3.9 STM6000 系列支援機種與型式",
+   "url": "https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_stm6000.htm"
+  },
+  "S_MAN_ET6000": {
+   "title": "GP-Pro EX 手冊 1.3.10 ET6000 系列支援機種與型式",
+   "url": "https://www.proface.com/data/manual/gpproex/new/refer/mergedProjects/welcome/setup_mm_et6000.htm"
+  },
+  "S_GPEX_SUP": {
+   "title": "GP-Pro EX 支援機種與版本（英文，含 GP3000、GP4000M 舊型號）",
+   "url": "https://www.proface.com/en-us/product/soft/gpproex/supported_models"
+  },
+  "S_GP3000_HW06": {
+   "title": "GP3000 Series 硬體手冊 2006 年版（使用者提供 agp3300_e.pdf，GP3000 機種型號表）",
+   "url": ""
+  },
+  "S_GP3000_JP_HW": {
+   "title": "GP3000 系列硬體手冊（日文，含機種名稱與型號對照）",
+   "url": "https://www.proface.com/media/58748"
+  },
+  "S_OC_SPEC": {
+   "title": "原廠產品規格頁（各型號網址為 www.proface.com/en/product/spec/型號）",
+   "url": "https://www.proface.com/en/product/spec/PFXST6700WAD"
+  },
+  "S_ST6000_EN": {
+   "title": "ST6000 系列產品線（英文頁，含第二代、GP-Pro EX 版、ATEX、塗層版）",
+   "url": "https://www.proface.com/en/product/hmi/st6000/lineup"
+  },
+  "S_ST3000_UM_3P": {
+   "title": "ST3000 系列使用手冊（簡中，第三方網站轉載，原廠規格頁查無）",
+   "url": "https://img.jdzj.com/UserDocument/mallpic/770760526/dn/zl10048.pdf"
+  },
+  "S_SPEC_ST6700AWADI": {
+   "title": "PFXST6700AWADI 原廠規格頁（ST6000 第二代 15 吋：內建即時時鐘、電池可換、裝置記憶體 4 GB）",
+   "url": "https://www.proface.com/en/product/spec/PFXST6700AWADI"
+  },
+  "S_SPEC_STM6B00DE": {
+   "title": "PFXSTM6B00DE 原廠規格頁（STM-6B00 GP-Pro EX 版：應用記憶體 64 MB、備份 320 KB、內建即時時鐘、電池可由使用者更換）",
+   "url": "https://www.proface.com/en/product/spec/PFXSTM6B00DE"
   }
  },
  "switches": [],
@@ -14650,7 +14718,7 @@ window.HMI_DATA = {
     "code": "PFXST6200WADE",
     "u": 64,
     "b": 320,
-    "n": "依 GP-Pro EX 型號 PFXST6200WADE"
+    "n": "原廠規格頁 PFXST6200WADE（GP-Pro EX 版）"
    },
    "features": {
     "remoteHmi": {
@@ -14785,7 +14853,7 @@ window.HMI_DATA = {
     "code": "PFXST6300TADE",
     "u": 64,
     "b": 320,
-    "n": "依 GP-Pro EX 型號 PFXST6300TADE"
+    "n": "原廠規格頁 PFXST6300TADE（GP-Pro EX 版）"
    },
    "features": {
     "remoteHmi": {
@@ -14909,7 +14977,7 @@ window.HMI_DATA = {
     "code": "PFXST6400WADE",
     "u": 64,
     "b": 320,
-    "n": "依 GP-Pro EX 型號 PFXST6400WADE"
+    "n": "原廠規格頁 PFXST6400WADE（GP-Pro EX 版）"
    },
    "features": {
     "remoteHmi": {
@@ -15041,7 +15109,7 @@ window.HMI_DATA = {
     "code": "PFXST6500WADE",
     "u": 64,
     "b": 320,
-    "n": "依 GP-Pro EX 型號 PFXST6500WADE"
+    "n": "原廠規格頁 PFXST6500WADE（GP-Pro EX 版）"
    },
    "features": {
     "remoteHmi": {
@@ -15176,7 +15244,7 @@ window.HMI_DATA = {
     "code": "PFXST6500TADE",
     "u": 64,
     "b": 320,
-    "n": "依 GP-Pro EX 型號 PFXST6500TADE"
+    "n": "原廠規格頁 PFXST6500TADE（GP-Pro EX 版）"
    },
    "features": {
     "remoteHmi": {
@@ -15301,7 +15369,7 @@ window.HMI_DATA = {
     "code": "PFXST6600WADE",
     "u": 64,
     "b": 320,
-    "n": "依 GP-Pro EX 型號 PFXST6600WADE"
+    "n": "原廠規格頁 PFXST6600WADE（GP-Pro EX 版）"
    },
    "features": {
     "remoteHmi": {
@@ -15560,7 +15628,7 @@ window.HMI_DATA = {
     "code": "PFXST6700WADE",
     "u": 64,
     "b": 320,
-    "n": "依 GP-Pro EX 型號 PFXST6700WADE"
+    "n": "原廠規格頁 PFXST6700WADE（GP-Pro EX 版）"
    },
    "features": {
     "remoteHmi": {
@@ -16066,11 +16134,16 @@ window.HMI_DATA = {
    "statusLatest": "full",
    "rtc": {
     "s": "yes",
-    "src": "S_USER_RTC",
-    "how": "斷電可保持時鐘",
-    "n": "使用者確認；備援元件型號原廠尚未公布"
+    "src": "S_SPEC_ST6700AWADI|S_USER_RTC",
+    "how": "可替換式電池",
+    "n": "原廠 PFXST6700AWADI 規格頁寫內建即時時鐘、電池可換"
    },
-   "memWeb": null,
+   "memWeb": {
+    "code": "PFXST6700AWADI",
+    "b": 512,
+    "o": "裝置記憶體 4 GB、DRAM 1 GB",
+    "n": "原廠規格頁 PFXST6700AWADI 只寫裝置記憶體，未寫使用者資料記憶體"
+   },
    "features": {
     "remoteHmi": {
      "s": "yes",
@@ -16169,7 +16242,7 @@ window.HMI_DATA = {
     "code": "PFXSTM6200WADE",
     "u": 64,
     "b": 320,
-    "n": "依 GP-Pro EX 型號 PFXSTM6200WADE"
+    "n": "原廠規格頁 PFXSTM6200WADE（GP-Pro EX 版）"
    },
    "features": {
     "remoteHmi": {
@@ -16288,7 +16361,7 @@ window.HMI_DATA = {
     "code": "PFXSTM6400WADE",
     "u": 64,
     "b": 320,
-    "n": "依 GP-Pro EX 型號 PFXSTM6400WADE"
+    "n": "原廠規格頁 PFXSTM6400WADE（GP-Pro EX 版）"
    },
    "features": {
     "remoteHmi": {
@@ -16399,14 +16472,15 @@ window.HMI_DATA = {
    "statusLatest": "full",
    "rtc": {
     "s": "yes",
-    "src": "S_RTC_SPEC",
-    "how": "一次電池（使用者不可更換）",
-    "n": "原廠規格頁寫電池用於時鐘資料備份"
+    "src": "S_SPEC_STM6B00DE",
+    "how": "可替換式電池",
+    "n": "原廠 PFXSTM6B00DE（GP-Pro EX 版）規格頁寫內建即時時鐘、電池可由使用者更換"
    },
    "memWeb": {
-    "code": "PFXSTM6B00D",
-    "o": "BLUE 使用時：應用記憶體 FLASH EPROM 128 MB、備份記憶體 NVRAM 500 KB、本機儲存 467 MB",
-    "n": "原廠規格頁只列 BLUE 使用時的數值，未列 GP-Pro EX"
+    "code": "PFXSTM6B00DE",
+    "u": 64,
+    "b": 320,
+    "n": "原廠規格頁 PFXSTM6B00DE（GP-Pro EX 版）；BLUE 版 PFXSTM6B00D 的記憶體規格不同"
    },
    "features": {
     "remoteHmi": {
