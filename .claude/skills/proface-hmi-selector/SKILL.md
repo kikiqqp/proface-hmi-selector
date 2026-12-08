@@ -151,3 +151,5 @@ index.html
 | `docs/資料整理紀錄.md` | 資料來源、判斷與待確認事項 |
 
 頁面底圖：`body::before` 以 CSS 內嵌 SVG 畫公司 LOGO（放大 200%、旋轉 15 度、240px 一格、`opacity:.35`），`.card`、`.side`、`.box`、`.cmp-wrap` 用 `light-dark()` 半透明底色（淺色 45%、深色 30%）加 `backdrop-filter:blur(16px) saturate(160%)`、亮邊與陰影做毛玻璃；`@media print` 關閉底圖並恢復白底。改顏色或大小時改這三處即可。
+
+原廠訂購型號：`data/csv/ordercodes.csv` 由 `build.py` 讀成 `oc = [{c, k, st, n, src}]`（依檔案順序，第一個為主要型號；`k` 只有 SP5000 用，值為「顯示模組」或「Box」）。比對方式多了「離線名稱」（比對 `offlineName`，SP5000 用）。網頁以 `ocCard()` 顯示卡片小字、`ocTxt()` 顯示規格表與比較表、`ocBox()` 顯示詳細頁區塊；查機種與舊機替換的搜尋框用 `qChips()`，比對 `hay()`（機種名稱、離線名稱、訂購型號，去掉大小寫、空白與橫線）。主要來源為 GP-Pro EX 手冊 1.3 各系列的 `setup_mm_*.htm`（來源代號 S_MAN_*）。ST6000、STM6000 的 D 結尾是 BLUE 版，GP-Pro EX 版是 DE 結尾，不可混用。
