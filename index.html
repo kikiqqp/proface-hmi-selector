@@ -365,7 +365,7 @@ const F = Object.assign({series:[], ver:[], size:[], aspect:[], cut:[], feats:[]
 for (const k of ['series','ver','size','aspect','cut','feats','iface','touch','cable','sw','eos','umem','bmem']) F[k] = Array.isArray(F[k]) ? F[k] : (F[k] ? [F[k]] : []);
 delete F.legacy; F.ver = F.ver.filter(v => VERS.includes(v) || v === PB3);
 const FEAT_OPTS = [['remoteHmi','Remote HMI（手機／平板）'],['gpViewer','GP-Viewer EX（電腦）'],['proFaceConnect','Pro-face Connect'],['ftp','FTP Server'],['email','E-mail 通知'],['ipsec','IPsec 加密'],['rtc','RTC（時鐘）']];
-// 記憶體條件為「至少」：同一組只能選一項，以 XML 的數值比對（不含可擴充容量）
+// 記憶體條件為「至少」：同一組只能選一項，以 XML 的數值比對（不含 XML 的 ExpandedGamenMemory）
 const UMEM_OPTS = [8, 16, 32, 64, 128];
 const BMEM_OPTS = [128, 320, 5120];
 const kbTxt = v => v >= 1024 ? (v / 1024) + ' MB' : v + ' KB';
@@ -433,7 +433,7 @@ function renderFilters() {
       <div class="chips" style="margin-top:.5rem">${cutouts.map(c => chip(esc(c.k), F.cut.includes(c.k), `data-f="cut" data-v="${esc(c.k)}"`, `<small>${[...c.inch].sort((a,b)=>a-b).map(i=>i+'吋').join('／')}</small>`)).join('')}</div>`)}
    ${grp('feat', '遠端連線功能及RTC', F.feats.length, `<div class="chips">${FEAT_OPTS.map(([k,l]) => chip(esc(l), F.feats.includes(k), `data-f="feats" data-v="${k}"`)).join('')}</div><p class="hint">RTC 只列出有內建時鐘的機種；需加裝選購電池才能保住時鐘（例如 GP4100 彩色機），或沒有電池備份（例如 GC-4408W）的機種列為注意。</p>`)}
    ${grp('iface', '介面', F.iface.length, `<div class="chips">${IFACE_OPTS.map(([k,l]) => chip(esc(l), F.iface.includes(k), `data-f="iface" data-v="${k}"`)).join('')}</div>`)}
-   ${grp('mem', '記憶體', F.umem.length + F.bmem.length, `<p class="meta">使用者資料記憶體（至少）</p><div class="chips">${UMEM_OPTS.map(v => chip(v + ' MB 以上', F.umem.includes(String(v)), `data-f="umem" data-v="${v}"`)).join('')}</div><p class="meta">備份記憶體（至少）</p><div class="chips">${BMEM_OPTS.map(v => chip(kbTxt(v) + ' 以上', F.bmem.includes(String(v)), `data-f="bmem" data-v="${v}"`)).join('')}</div><p class="hint">每組選一項，列出容量不小於該值的機種。以 GP-Pro EX 的 XML 數值為準，不含可擴充的容量；原廠規格頁的容量寫在詳細頁。</p>`)}
+   ${grp('mem', '記憶體', F.umem.length + F.bmem.length, `<p class="meta">使用者資料記憶體（至少）</p><div class="chips">${UMEM_OPTS.map(v => chip(v + ' MB 以上', F.umem.includes(String(v)), `data-f="umem" data-v="${v}"`)).join('')}</div><p class="meta">備份記憶體（至少）</p><div class="chips">${BMEM_OPTS.map(v => chip(kbTxt(v) + ' 以上', F.bmem.includes(String(v)), `data-f="bmem" data-v="${v}"`)).join('')}</div><p class="hint">每組選一項，列出容量不小於該值的機種。以 GP-Pro EX 的 XML 數值為準；原廠規格頁的容量寫在詳細頁。</p>`)}
    ${grp('touch', '觸控', F.touch.length, `<div class="chips">${TOUCH_OPTS.map(([k,l]) => chip(esc(l), F.touch.includes(k), `data-f="touch" data-v="${k}"`)).join('')}</div>`)}
    ${grp('cable', '傳輸線', F.cable.length, `<div class="chips">${CABLE_OPTS.map(([k,l]) => chip(esc(l), F.cable.includes(k), `data-f="cable" data-v="${esc(k)}"`)).join('')}</div><p class="hint">選手上有的傳輸線，列出可以用這條線傳畫面的機種。</p>`)}
    ${grp('eos', '停售狀態', F.eos.length, `<div class="chips">${chip('排除已停售', F.eos.includes('hide'), 'data-f="eos" data-v="hide"')}</div><p class="hint">依原廠停售與推薦替換產品頁，排除停售日已過的機種。</p>`)}
@@ -687,7 +687,7 @@ function specRows(m) {
     ['傳輸線', cableTxt(m)], ['開發軟體', m.software || 'GP-Pro EX'], ...(m.convert ? [['GP-Pro EX 專案轉換', m.convert.to]] : []),
     ['BLUE', softTxt(m, 'blue')], ['BLUE Open Studio', softTxt(m, 'bos')],
     ...((m.discon || []).length ? [['停售／停修', eosTxt(m)]] : []),
-    ['使用者資料記憶體', memU(m)], ...(m.appMemoryExpandedMB ? [['可擴充容量', m.appMemoryExpandedMB + ' MB（擴充條件原廠未說明）']] : []), ['備份記憶體', memB(m)], ...(memNote(m) ? [['原廠規格頁記憶體說明', memNote(m)]] : []), ['時鐘（RTC）', rtcTxt(m)],
+    ['使用者資料記憶體', memU(m)], ['備份記憶體', memB(m)], ...(memNote(m) ? [['原廠規格頁記憶體說明', memNote(m)]] : []), ['時鐘（RTC）', rtcTxt(m)],
     ...VERS.map(v => ['GP-Pro EX ' + v, VLONG[vst(m,v)]]),
     [m.key.startsWith('extra|') ? '分組／型號' : 'XML 名稱', m.group ? m.group + '／' + m.name : m.name],
     ...(m.xmlAlias ? [['XML 名稱變更', aliasTxt(m)]] : [])
@@ -808,7 +808,7 @@ function renderCompare() {
     ['解析度', resTxt], ['開口', m => cutTxt(m.cutout)],
     ...FK.map(k => [D.featureDefs[k].label, m => { const v = f(m,k); return (SLAB[v.s] || '待確認') + (v.conn ? `（${v.conn} 台）` : ''); }]),
     ['LAN 埠', m => portN(m.ethernet)], ['COM 埠', m => comTxt(m) + (m.comAdded ? `（另 ${m.comAdded.ports.map(c => c.port).join('、')} 需擴充或待確認）` : '')], ['USB A', m => portN(m.usbA)],
-    ['記憶卡槽', m => m.cardSlot ? '有' : '無'], ['觸控', m => TOUCH[m.touch] || ''], ['使用者資料記憶體', m => m.appMemoryMB ? m.appMemoryMB + ' MB' : '未標示'], ['可擴充容量', m => m.appMemoryExpandedMB ? m.appMemoryExpandedMB + ' MB' : '無'], ['時鐘（RTC）', m => m.rtc ? RTCS[m.rtc.s] + (m.rtc.how ? '，' + m.rtc.how : '') : '未建檔'], ['備份記憶體', m => m.backupMemoryKB != null ? kbTxt(m.backupMemoryKB) : '未標示'],
+    ['記憶卡槽', m => m.cardSlot ? '有' : '無'], ['觸控', m => TOUCH[m.touch] || ''], ['使用者資料記憶體', m => m.appMemoryMB ? m.appMemoryMB + ' MB' : '未標示'], ['時鐘（RTC）', m => m.rtc ? RTCS[m.rtc.s] + (m.rtc.how ? '，' + m.rtc.how : '') : '未建檔'], ['備份記憶體', m => m.backupMemoryKB != null ? kbTxt(m.backupMemoryKB) : '未標示'],
     ['傳輸線', m => m.cable ? m.cable.t : '待確認'], ['開發軟體', m => m.software || 'GP-Pro EX'],
     ['BLUE', m => softTxt(m, 'blue')], ['BLUE Open Studio', m => softTxt(m, 'bos')], ['停售／停修', m => eosTxt(m) || '未列於原廠停售清單']];
   const today = new Date().toLocaleDateString('sv-SE');
