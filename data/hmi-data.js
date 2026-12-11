@@ -1,5 +1,5 @@
 window.HMI_DATA = {
- "updated": "2026-12-11 10:36:49",
+ "updated": "2026-12-11 10:59:14",
  "sourceVersion": "5.02",
  "series": {
   "GP6000A": {
@@ -18620,14 +18620,15 @@ window.HMI_DATA = {
    "appMemoryExpandedMB": null,
    "backupMemoryKB": 128.0,
    "revisions": [],
-   "firstSeen": "5.01",
+   "firstSeen": "4.09",
    "inVersions": [
+    "4.09",
     "5.01",
     "5.02"
    ],
    "versions": {
     "4.08": "absent",
-    "4.09": "absent",
+    "4.09": "full",
     "5.01": "free",
     "5.02": "free"
    },
@@ -18888,14 +18889,15 @@ window.HMI_DATA = {
    "appMemoryExpandedMB": 128.0,
    "backupMemoryKB": 128.0,
    "revisions": [],
-   "firstSeen": "5.01",
+   "firstSeen": "4.09",
    "inVersions": [
+    "4.09",
     "5.01",
     "5.02"
    ],
    "versions": {
     "4.08": "absent",
-    "4.09": "absent",
+    "4.09": "full",
     "5.01": "free",
     "5.02": "free"
    },

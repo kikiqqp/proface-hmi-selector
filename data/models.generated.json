@@ -10670,14 +10670,15 @@
    "appMemoryExpandedMB": null,
    "backupMemoryKB": 128.0,
    "revisions": [],
-   "firstSeen": "5.01",
+   "firstSeen": "4.09",
    "inVersions": [
+    "4.09",
     "5.01",
     "5.02"
    ],
    "versions": {
     "4.08": "absent",
-    "4.09": "absent",
+    "4.09": "full",
     "5.01": "free",
     "5.02": "free"
    },
@@ -10720,14 +10721,15 @@
    "appMemoryExpandedMB": 128.0,
    "backupMemoryKB": 128.0,
    "revisions": [],
-   "firstSeen": "5.01",
+   "firstSeen": "4.09",
    "inVersions": [
+    "4.09",
     "5.01",
     "5.02"
    ],
    "versions": {
     "4.08": "absent",
-    "4.09": "absent",
+    "4.09": "full",
     "5.01": "free",
     "5.02": "free"
    },
