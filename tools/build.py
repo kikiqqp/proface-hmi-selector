@@ -70,8 +70,8 @@ def num(v, where, field):
 
 def make_matcher(r):
     kind, values = r.get("比對方式", "全部") or "全部", [x.strip() for x in r.get("比對值", "").split("|") if x.strip()]
-    if kind not in ("全部", "完全相同", "開頭", "XML群組", "離線名稱"):
-        errors.append(f"{r['_where']}：比對方式只能是 全部／完全相同／開頭／XML群組／離線名稱（{kind}）")
+    if kind not in ("全部", "完全相同", "開頭", "XML群組", "離線名稱", "XML ID"):
+        errors.append(f"{r['_where']}：比對方式只能是 全部／完全相同／開頭／XML群組／離線名稱／XML ID（{kind}）")
     return {"series": r.get("系列", ""), "kind": kind, "values": values}
 
 
@@ -86,6 +86,8 @@ def matches(mt, m):
         return m["group"] in mt["values"]
     if mt["kind"] == "離線名稱":
         return (m.get("offlineName") or "") in mt["values"]
+    if mt["kind"] == "XML ID":
+        return m.get("key", "").split("|")[0] in mt["values"]
     return True
 
 
@@ -287,14 +289,43 @@ def build(check_only=False):
                     oc[key] = r[col]
             ocrules.append({"m": make_matcher(r), "oc": oc, "where": w})
 
+    # OP 安裝程式（選用檔案）：GP-Pro EX 安裝目錄 OP 資料夾內的檔案用途，與各機種的關係
+    oppk = []
+    if (CSV_DIR / "op_packages.csv").exists():
+        for r in read_csv("op_packages.csv"):
+            w = r["_where"]
+            if not r.get("安裝程式") or not r.get("判定") or not r.get("來源"):
+                errors.append(f"{w}：安裝程式、判定、來源不可空白")
+            for s_ in split_src(r.get("來源", "")):
+                if s_ not in sources:
+                    errors.append(f"{w}：來源代號 {s_} 不在 sources.csv")
+            oppk.append({"p": r.get("安裝程式", ""), "v409": r.get("4.09.600") == "有", "v502": r.get("5.02") == "有", "t": r.get("類型", ""),
+                         "how": r.get("安裝方式", ""), "c": r.get("內容", ""), "u": r.get("用途", ""), "j": r.get("判定", ""), "src": r.get("來源", "")})
+    opnames = {x["p"] for x in oppk}
+    oprules = []
+    if (CSV_DIR / "op_models.csv").exists():
+        for r in read_csv("op_models.csv"):
+            w = r["_where"]
+            if r.get("安裝程式") not in opnames:
+                errors.append(f"{w}：安裝程式 {r.get('安裝程式')} 不在 op_packages.csv")
+            if r.get("作用") not in ("新增機種", "開啟功能", "機種改名", "重新登錄"):
+                errors.append(f"{w}：作用只能是 新增機種／開啟功能／機種改名／重新登錄")
+            vv = split_src(r.get("OP版本", ""))
+            if not vv or any(v not in ("4.09.600", "5.02") for v in vv):
+                errors.append(f"{w}：OP版本只能是 4.09.600、5.02（以 | 分隔）")
+            o = {"p": r.get("安裝程式", ""), "a": r.get("作用", ""), "v": vv, "src": r.get("來源", "")}
+            if r.get("說明"):
+                o["n"] = r["說明"]
+            oprules.append({"m": make_matcher(r), "op": o, "where": w})
+
     # 檢查來源代號與系列代號
-    for group, items in (("功能", frules), ("開口", crules), ("替換", rrules), ("特殊開關", srules), ("傳輸線", cbrules), ("停售", drules), ("軟體", swrules), ("記憶體", mrules), ("時鐘", rtcrules), ("訂購型號", ocrules)):
+    for group, items in (("功能", frules), ("開口", crules), ("替換", rrules), ("特殊開關", srules), ("傳輸線", cbrules), ("停售", drules), ("軟體", swrules), ("記憶體", mrules), ("時鐘", rtcrules), ("訂購型號", ocrules), ("OP", oprules)):
         for it in items:
             if it["m"]["series"] and it["m"]["series"] not in series:
                 errors.append(f"{it['where']}：系列代號 {it['m']['series']} 不在 series.csv")
             srcs = it.get("src") or [x for x in [it.get("c", {}).get("src"), it.get("r", {}).get("src")] if x]
             srcs = [y for x in srcs for y in split_src(x)] + split_src(it.get("cb", {}).get("src", ""))
-            srcs += split_src(it.get("d", {}).get("src", "")) + split_src(it.get("v", {}).get("src", "")) + split_src(it.get("rt", {}).get("src", "")) + split_src(it.get("oc", {}).get("src", ""))
+            srcs += split_src(it.get("d", {}).get("src", "")) + split_src(it.get("v", {}).get("src", "")) + split_src(it.get("rt", {}).get("src", "")) + split_src(it.get("oc", {}).get("src", "")) + split_src(it.get("op", {}).get("src", ""))
             for s in srcs:
                 if s not in sources:
                     errors.append(f"{it['where']}：來源代號 {s} 不在 sources.csv")
@@ -376,10 +407,15 @@ def build(check_only=False):
                 used.add(("oc", i))
                 if it["oc"]["c"] not in [x["c"] for x in ocs]:
                     ocs.append(it["oc"])
-        mm = dict(m, oc=ocs, rtc=rtc, memWeb=memw, features=feats, featureSrc=fsrc, cutout=cut, replace=reps, switches=sws, cable=cable, discon=disc, soft=soft)
+        ops = []
+        for i, it in enumerate(oprules):
+            if matches(it["m"], m):
+                used.add(("op", i))
+                ops.append(it["op"])
+        mm = dict(m, op=ops, oc=ocs, rtc=rtc, memWeb=memw, features=feats, featureSrc=fsrc, cutout=cut, replace=reps, switches=sws, cable=cable, discon=disc, soft=soft)
         models.append(mm)
 
-    for tag, items in (("f", frules), ("c", crules), ("r", rrules), ("s", srules), ("cb", cbrules), ("d", drules), ("sw", swrules), ("mw", mrules), ("rt", rtcrules), ("oc", ocrules)):
+    for tag, items in (("f", frules), ("c", crules), ("r", rrules), ("s", srules), ("cb", cbrules), ("d", drules), ("sw", swrules), ("mw", mrules), ("rt", rtcrules), ("oc", ocrules), ("op", oprules)):
         for i, it in enumerate(items):
             if (tag, i) not in used:
                 print(f"提醒：{it['where']} 沒有對應到任何機種")
@@ -403,6 +439,7 @@ def build(check_only=False):
         "featureDefs": fdefs,
         "sources": sources,
         "switches": switches,
+        "opPackages": oppk,
         "models": models,
     }
     # 資料庫日期：台灣時間，只有資料內容真的改變時才更新，避免每次建置都產生新提交
