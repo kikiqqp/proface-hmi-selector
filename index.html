@@ -99,6 +99,9 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.card,.box,.cmp-wrap{background:color-mix(in srgb,var(--bg) 90%,transparent)}.side{background:color-mix(in srgb,var(--panel) 90%,transparent)}}
 .card.near{border-style:dashed}
 .card h3{margin:0;font-size:1.2rem;line-height:1.25}
+.b-op{background:light-dark(#fdeccd,#3a2a10);color:light-dark(#8a4b00,#f3c37a);font-weight:700}
+.opt td:first-child{font-weight:600;min-width:11rem;overflow-wrap:anywhere}.opt td:nth-child(3){min-width:20rem}.opt .meta{display:block;font-weight:400}.opt .chip{font-size:.78rem;padding:.12rem .5rem;margin:.1rem 0}
+.opv{font-size:.8rem;color:var(--muted)}
 .ocd{font-size:.8rem;color:var(--muted);margin-top:.3rem;line-height:1.5;min-width:13.5rem}
 .oc{font-size:.85rem;color:var(--muted);margin-top:-.15rem;word-break:break-all}.oc b{color:var(--ink);font-weight:600;letter-spacing:.01em}
 .q{width:100%;box-sizing:border-box;padding:.6rem .85rem;border:1.5px solid var(--line);border-radius:.6rem;background:var(--bg);color:var(--ink);font-size:1rem;font-family:inherit}.q:focus{outline:2px solid var(--accent,#0f4c5c);outline-offset:1px}
@@ -195,6 +198,7 @@ footer{color:var(--muted);font-size:.85rem;padding:0 max(4vw,1rem) 2rem;max-widt
   <button role="tab" data-v="model">查機種</button>
   <button role="tab" data-v="replace">舊機替換</button>
   <button role="tab" data-v="compare">比較 <span id="cmpN"></span></button>
+  <button role="tab" data-v="op">OP 安裝程式</button>
   <button role="tab" data-v="about">說明與來源</button>
  </nav>
 </header>
@@ -228,6 +232,7 @@ footer{color:var(--muted);font-size:.85rem;padding:0 max(4vw,1rem) 2rem;max-widt
   <div id="rDetail"><div class="empty">選擇現場的舊機，這裡會列出原廠建議替換機種，以及開口相同、可直接換裝的現行機種</div></div>
  </section>
  <section class="view" id="v-compare"><div id="cmp"></div></section>
+ <section class="view" id="v-op"><div id="op"></div></section>
  <section class="view" id="v-about"><div id="about"></div></section>
 </main>
 <div class="tray" id="tray"><span id="trayTxt"></span><button class="btn" id="trayGo">開始比較</button><button class="btn" id="trayClr">清空</button></div>
@@ -268,6 +273,12 @@ const ocTxt = m => ocList(m).map(o => o.c + (o.k ? '（' + (OCK[o.k] || o.k) + '
 const ocBox = m => { const l = ocList(m);
   return `<div class="box" style="grid-column:1/-1"><h3>原廠訂購型號</h3>${l.length ? `<table class="stack"><thead><tr><th>訂購型號</th><th>說明</th><th>銷售狀態</th><th>來源</th></tr></thead><tbody>${l.map(o => `<tr><td><b>${o.src.includes('S_OC_SPEC') ? `<a href="${esc(MEMW_URL(o.c))}" target="_blank" rel="noopener">${esc(o.c)}</a>` : esc(o.c)}</b></td><td>${esc([OCK[o.k] || o.k, o.n].filter(Boolean).join('，') || '')}</td><td>${o.st ? `<span class="pill ${OCPILL[o.st] || 's-'}">${esc(o.st)}</span>` : '<span class="meta">未標示</span>'}${o.d ? `<div class="ocd">停售日<br>${o.d.split('；').map(esc).join('<br>')}</div>` : ''}</td><td>${o.src.split('|').map(srcLink).join('、')}</td></tr>`).join('')}</tbody></table>` : '<span class="meta">尚未找到原廠訂購型號</span>'}
    <p class="hint">GP-Pro EX 機種名稱：${esc(m.name)}${m.offlineName ? '（離線名稱 ' + esc(m.offlineName) + '）' : ''}。開專案時選這個機種；報價、下單用上面的訂購型號。</p></div>`; };
+const opList = m => m.op || [];
+const opNeed = m => opList(m).filter(o => o.a === '新增機種');
+const OPVER = v => v.join('、');
+const opLine = o => ({'新增機種': `需先安裝 OP 資料夾的 ${o.p}，GP-Pro EX 才能選用此機種`, '開啟功能': `安裝 OP 資料夾的 ${o.p} 後才能設定 E-mail`, '機種改名': `安裝 OP 資料夾的 ${o.p} 後，機種名稱會改成代稱`, '重新登錄': `OP 資料夾的 ${o.p} 內含此機種定義`}[o.a] || o.p) + (o.n ? '（' + o.n + '）' : '') + `；OP 資料夾版本：${OPVER(o.v)}`;
+const opTxt = m => opList(m).map(opLine).join('；') || '不需要';
+const opBadge = m => opNeed(m).length ? `<span class="badge b-op" title="${esc(opNeed(m).map(o => o.p).join('、'))}">需裝 OP</span>` : '';
 const normQ = s => String(s || '').toUpperCase().replace(/[\s\-_()（）*＊＋+]/g, '');
 const HAY = new Map();
 const hay = m => { if (!HAY.has(m.key)) HAY.set(m.key, [m.name, m.offlineName, name(m), ...ocList(m).map(o => o.c)].map(normQ).join('|')); return HAY.get(m.key); };
@@ -490,7 +501,7 @@ function renderFind() {
       <span class="meta">${esc(ser(m.series).label)}</span>
       <h3>${esc(title)}</h3>
       ${ocList(m).length ? `<div class="oc">${ocCard(m)}</div>` : ''}
-      ${badge(m)}${eosBadge(m)}
+      ${badge(m)}${eosBadge(m)}${opBadge(m)}
       <div class="spec">${m.inch ? `<span><b>${esc(m.inch)}</b> 吋</span>` : ''}<span>${esc(m.resolutionPx || m.resolution || '')}</span><span>開口 <b>${esc(cutKey(m.cutout) || cutTxt(m.cutout))}</b></span>${m.appMemoryMB ? `<span>使用者資料記憶體 <b>${esc(m.appMemoryMB)}</b> MB</span>` : ''}</div>
       ${boxes.length ? `<div class="meta">可搭配 Box：${esc(boxes.join('、'))}</div>` : ''}
       ${!current(m) && CARD_FK.every(k => f(m,k).s === 'no') ? '' : `<div class="pills">${pills(m, CARD_FK)}</div>`}
@@ -680,7 +691,7 @@ function featTable(m) {
 }
 function specRows(m) {
   return [
-    ['GP-Pro EX 機種名稱', m.name], ['原廠訂購型號', ocTxt(m)], ['系列', ser(m.series).label], ['尺寸', m.inch ? m.inch + ' 吋' : '不適用'], ['解析度', resTxt(m)],
+    ['GP-Pro EX 機種名稱', m.name], ['原廠訂購型號', ocTxt(m)], ...(opList(m).length ? [['OP 安裝程式', opTxt(m)]] : []), ['系列', ser(m.series).label], ['尺寸', m.inch ? m.inch + ' 吋' : '不適用'], ['解析度', resTxt(m)],
     ['色彩', m.color === 'Color' ? '彩色' : m.color === 'Mono' ? '單色' : m.color], ['觸控', TOUCH[m.touch] || (m.touch ? m.touch : '未標示')],
     ['LAN 埠', portN(m.ethernet)], ['COM 埠', comTxt(m)], ...(m.comAdded ? [['其他 COM 埠', comMore(m)]] : []),
     ['USB A', portN(m.usbA)], ['USB mini／micro B', [m.usbMiniB ? 'mini ' + m.usbMiniB : '', m.usbMicroB ? 'micro ' + m.usbMicroB : ''].filter(Boolean).join('、') || '無'],
@@ -706,7 +717,7 @@ function cutDrawing(c) {
 function renderDetail(m, target) {
   const c = m.cutout || {};
   const sc = sameCut(m);
-  const srcs = [...new Set([...(m.featureSrc || []), c.src, ...(m.rtc?.src || '').split('|'), ...ocList(m).flatMap(o => o.src.split('|')), ...m.replace.map(r => r.src), ...(m.cable?.src || '').split('|'), m.convert?.src].filter(Boolean))];
+  const srcs = [...new Set([...(m.featureSrc || []), c.src, ...(m.rtc?.src || '').split('|'), ...ocList(m).flatMap(o => o.src.split('|')), ...opList(m).flatMap(o => o.src.split('|')), ...m.replace.map(r => r.src), ...(m.cable?.src || '').split('|'), m.convert?.src].filter(Boolean))];
   $(target).innerHTML = `
    <div class="row" style="justify-content:space-between;align-items:flex-start;margin-bottom:0.75rem">
     <div><h2 class="title">${esc(name(m))}</h2><div class="row">${badge(m)}<span class="meta">${esc(ser(m.series).label)}　${esc(ser(m.series).desc || '')}</span></div></div>
@@ -805,7 +816,7 @@ function renderCompare() {
   const ms = cmp.map(k => byKey.get(k)).filter(Boolean);
   if (!ms.length) { $('#cmp').innerHTML = '<div class="empty">還沒有加入比較的機種。在找機種或查機種按「加入比較」，最多 4 台</div>'; return; }
   const rows = [
-    ['系列', m => ser(m.series).label], ['原廠訂購型號', ocTxt], ...VERS.map(v => ['GP-Pro EX ' + v, m => VLONG[vst(m,v)]]), ['尺寸', m => m.inch ? m.inch + ' 吋' : '不適用'],
+    ['系列', m => ser(m.series).label], ['原廠訂購型號', ocTxt], ['OP 安裝程式', m => opList(m).map(o => o.p + '（' + o.a + '）').join('、') || '不需要'], ...VERS.map(v => ['GP-Pro EX ' + v, m => VLONG[vst(m,v)]]), ['尺寸', m => m.inch ? m.inch + ' 吋' : '不適用'],
     ['解析度', resTxt], ['開口', m => cutTxt(m.cutout)],
     ...FK.map(k => [D.featureDefs[k].label, m => { const v = f(m,k); return (SLAB[v.s] || '待確認') + (v.conn ? `（${v.conn} 台）` : ''); }]),
     ['LAN 埠', m => portN(m.ethernet)], ['COM 埠', m => comTxt(m) + (m.comAdded ? `（另 ${m.comAdded.ports.map(c => c.port).join('、')} 需擴充或待確認）` : '')], ['USB A', m => portN(m.usbA)],
@@ -820,6 +831,26 @@ function renderCompare() {
 }
 
 /* ---------- 說明 ---------- */
+function renderOp() {
+  const P = D.opPackages || [];
+  const rel = p => M.filter(m => opList(m).some(o => o.p === p));
+  const JUD = j => j.startsWith('確定') ? (j === '確定' ? 's-yes' : 's-cond') : 's-unknown';
+  const srcs = [...new Set(P.flatMap(p => p.src.split('|')))];
+  $('#op').innerHTML = `
+   <div class="detail">
+    <div class="box" style="grid-column:1/-1"><h3>OP 資料夾是什麼</h3>
+     <p>GP-Pro EX 安裝目錄下有一個 OP 資料夾（例如 C:\\Program Files (x86)\\Pro-face\\GP-Pro EX 4.**\\OP，預設為隱藏資料夾，要先在檔案總管開啟「顯示隱藏的項目」）。裡面的 Setup.exe 是 7-Zip 或 RAR 自解壓檔，解開後執行下列兩種安裝程式之一：</p>
+     <ul class="src"><li><b>HmiInstaller</b>：把機種定義併進 GP-Pro EX 的機種清單（HmiInfo.xml）。安裝後機種選單才會出現該機種，或改變機種的屬性、名稱。</li><li><b>OptionSetup</b>：把執行程式、系統畫面、字典或功能開關檔複製到 GP-Pro EX 的 SYSTEM 或共用資料夾。</li></ul>
+     <p>安裝前請先關閉 GP-Pro EX。4.x 與 5.x 的 OP 檔案綁定各自的 GP-Pro EX 版本，不能互用。需要安裝的機種，卡片上會標 <span class="badge b-op">需裝 OP</span>，詳細頁的「OP 安裝程式」列寫出要裝哪個檔案。</p>
+     <p class="hint">本站使用的 5.02 XML 取自已安裝過部分 OP 檔案的電腦，所以 GP-4301TW 等 5 台的名稱是 FYKSetup 改過的代稱，GP-4114T、LT4000M 的 E-mail 是 EMCSetup 打開的。這些地方已在對應機種註明。</p></div>
+    <div class="box" style="grid-column:1/-1"><h3>OP 資料夾檔案一覽</h3>
+     <table class="stack opt"><thead><tr><th>檔案</th><th>OP 版本</th><th>內容與用途</th><th>判定</th><th>相關機種</th></tr></thead><tbody>
+     ${P.map(p => { const r = rel(p.p); return `<tr><td>${esc(p.p)}<span class="meta">${esc(p.t)}｜${esc(p.how)}</span></td><td class="opv">${[p.v409 ? '4.09.600' : '', p.v502 ? '5.02' : ''].filter(Boolean).join('<br>')}</td><td>${esc(p.u)}<span class="meta">內容：${esc(p.c)}</span></td><td><span class="pill ${JUD(p.j)}">${esc(p.j)}</span></td><td>${r.length ? r.map(m => `<button class="chip" data-open="${esc(m.key)}">${esc(isSP(m) ? spDisp(m) + '＋' + spBox(m) : clean(m.name))}${ocList(m).length ? ` <small>${esc((ocList(m).find(o => o.k !== 'Box') || ocList(m)[0]).c)}</small>` : ''}</button>`).join(' ') : '<span class="meta">無</span>'}</td></tr>`; }).join('')}
+     </tbody></table>
+     <p class="hint">「確定」：解開檔案後直接看到的內容（機種定義、檔案清單）；「推測」：依檔名與內容推斷，原廠沒有公開說明，請以 Pro-face 窗口回覆為準。只解開檢視，沒有執行任何程式。</p></div>
+    <div class="box" style="grid-column:1/-1"><h3>資料來源</h3><ul class="src">${srcs.map(x => `<li>${srcLink(x)}</li>`).join('')}</ul></div>
+   </div>`;
+}
 function renderAbout() {
   $('#about').innerHTML = `
    <div class="detail">
@@ -866,7 +897,7 @@ function cableBox() {
 }
 
 /* ---------- 分頁 ---------- */
-const VIEWS = ['find','model','replace','compare','about'];
+const VIEWS = ['find','model','replace','compare','op','about'];
 let cur = '';
 function go(v) {
   if (!VIEWS.includes(v)) v = 'find';
@@ -901,7 +932,7 @@ function setFs(v) {
 document.querySelector('.fs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setFs(b.dataset.fs); });
 setFs(store.get('fs', ''));
 $('#ver').textContent = `機種資料 ${M.length} 筆` + (D.updated ? `，資料庫日期: ${D.updated}` : '');
-renderFilters(); renderFind(); renderModelPick(); renderReplacePick(); renderAbout();
+renderFilters(); renderFind(); renderModelPick(); renderReplacePick(); renderOp(); renderAbout();
 go(location.hash.slice(1) || 'find');
 }
 </script>
