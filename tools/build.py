@@ -279,8 +279,10 @@ def build(check_only=False):
                 errors.append(f"{w}：來源不可空白")
             if r.get("銷售狀態", "") not in ("", "現行", "已公告停售", "已停售", "即將上市"):
                 errors.append(f"{w}：銷售狀態只能是 現行／已公告停售／已停售／即將上市 或空白")
+            if r.get("銷售狀態") == "已公告停售" and not r.get("停售日期"):
+                errors.append(f"{w}：已公告停售須填停售日期（含地區）")
             oc = {"c": r.get("訂購型號", ""), "src": r.get("來源", "")}
-            for key, col in (("k", "用途"), ("st", "銷售狀態"), ("n", "說明")):
+            for key, col in (("k", "用途"), ("st", "銷售狀態"), ("d", "停售日期"), ("n", "說明")):
                 if r.get(col):
                     oc[key] = r[col]
             ocrules.append({"m": make_matcher(r), "oc": oc, "where": w})

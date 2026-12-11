@@ -117,7 +117,7 @@ for m in D["models"]:
         "；".join(notes), FORM.get(m["form"], m["form"]), TOUCH.get(m["touch"], m["touch"] or ""),
         m["ethernet"] if m["ethernet"] is not None else "", "、".join(f"{x['port']} {x['type']}" for x in m["com"]),
         m["usbA"] if m["usbA"] is not None else "", usbmb, "有" if m["cardSlot"] else "無" if m["cardSlot"] is False else "",
-        m["appMemoryMB"] or "", m.get("appMemoryExpandedMB") or "", m.get("backupMemoryKB") if m.get("backupMemoryKB") is not None else "", mem_web(m), rtc_txt(m), "、".join(o["c"] + (f"（{o['st']}）" if o.get("st") else "") for o in m.get("oc", [])), rep, *(["；".join(f"{x['sw']} {x['use'] or x['zh']}" for x in m.get("switches", []))] if HAS_SW else []), src_title(c.get("src", "")), "、".join(src_title(s) for s in sorted(fsrc)),
+        m["appMemoryMB"] or "", m.get("appMemoryExpandedMB") or "", m.get("backupMemoryKB") if m.get("backupMemoryKB") is not None else "", mem_web(m), rtc_txt(m), "、".join(o["c"] + (f"（{o['st']}" + (f"，停售日 {o['d']}" if o.get("d") else "") + "）" if o.get("st") else "") for o in m.get("oc", [])), rep, *(["；".join(f"{x['sw']} {x['use'] or x['zh']}" for x in m.get("switches", []))] if HAS_SW else []), src_title(c.get("src", "")), "、".join(src_title(s) for s in sorted(fsrc)),
         m["group"], m["name"], None,
     ])
 hdr_fill = PatternFill("solid", fgColor="EAF2FB")
