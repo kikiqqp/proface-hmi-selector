@@ -92,6 +92,7 @@
 28. GP-Pro EX 4.09 的 XML 換成 4.09.600 版：多了 ET-6400WA01、ET-6500WA01，這兩台改為 4.09 可新建、首次出現 4.09；訂購型號 PFXET6400WAD01、PFXET6500WAD01 的說明補上「附搜尋／排序功能」。
 29. 需另裝 OP 資料夾安裝程式的機種：訂購型號說明補上 ET-6400WA01、ET-6500WA01 需裝 CHETSetup.exe，ST-6600WA01 需裝 STSetup.exe（使用者提供）；GP-4402WW、GP-4502WW 需裝 YTSetup.exe，GC-4401W、GC-4501W 需裝 GCSetup.exe（施耐德電機韓國 FAQ）。OP 資料夾在 GP-Pro EX 安裝目錄下，預設隱藏。
 30. OP 安裝程式：新增「OP 安裝程式」分頁，說明 GP-Pro EX OP 資料夾 25 個檔案的用途（確定或推測）與相關機種；新增 `op_packages.csv`、`op_models.csv`，比對方式新增「XML ID」；需先安裝 OP 檔案的機種在卡片標「需裝 OP」，規格表、比較表與核對總表加「OP 安裝程式」。確認 5.02 XML 的 5 個代稱來自 FYKSetup、GP-4114T 與 LT4000M 的 E-mail 標示來自 EMCSetup。
+31. OP 安裝說明改放詳細頁最上方的「GP-Pro EX 安裝注意（OP 安裝程式）」區塊，原廠訂購型號的說明欄不再寫安裝程式；「OP 安裝程式」分頁移到最後；OP 分頁的相關機種按鈕加註主要訂購型號（例如 GP-4402WW 為 PFXGP4402WADW）。
 
 ## 1.1.0（2026-11-25）
 
