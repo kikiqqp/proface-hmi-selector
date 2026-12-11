@@ -1,5 +1,5 @@
 window.HMI_DATA = {
- "updated": "2026-12-11 11:32:20",
+ "updated": "2026-12-11 11:41:32",
  "sourceVersion": "5.02",
  "series": {
   "GP6000A": {
@@ -1283,7 +1283,7 @@ window.HMI_DATA = {
    "url": "https://www.proface.com/en/product/hmi/sp5000/lineup"
   },
   "S_USER_OP": {
-   "title": "使用者提供（2026-12-11）：ET-6400WA01、ET-6500WA01 需安裝 OP 資料夾的 CHETSetup.exe，ST-6600WA01 需安裝 STSetup.exe",
+   "title": "使用者提供：ET-6400WA01、ET-6500WA01 需安裝 OP 資料夾的 CHETSetup.exe，ST-6600WA01 需安裝 STSetup.exe",
    "url": ""
   },
   "S_SE_KR_GCSETUP": {
@@ -1295,7 +1295,7 @@ window.HMI_DATA = {
    "url": "https://www.se.com/kr/ko/faqs/FA288669"
   },
   "S_USER_OPFILES": {
-   "title": "使用者提供的 GP-Pro EX 4.09.600 與 5.02 安裝目錄 OP 資料夾檔案（2026-12-11 解開檢視內容，未執行）",
+   "title": "使用者提供的 GP-Pro EX 4.09.600 與 5.02 OP 資料夾檔案",
    "url": ""
   }
  },
