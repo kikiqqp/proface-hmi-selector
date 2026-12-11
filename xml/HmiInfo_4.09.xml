@@ -10807,5 +10807,125 @@
         <Property name="Email">yes</Property>
       </Revision>
     </Model>
+    <Model id="020B0F00" size="ET-64** Series" name="ET-6400WA01 WVGA (800*480)" inner_board_id="0" offline_name="ET6400WA01">
+      <Revision id="0" name="">
+        <Property name="Inchi">7.0</Property>
+        <Property name="Device">TFT</Property>
+        <Property name="Resolution">WVGA</Property>
+        <Property name="Color">Color</Property>
+        <Property name="Scale">16777216</Property>
+        <Property name="Blink">0</Property>
+        <Property name="MaxAttach">2</Property>
+        <Property name="Ethernet" nums="1">yes</Property>
+        <Property name="Com1">
+          <Type name="RS232C" rts="yes" cts="yes" dtr="yes" dsr="yes" vcc="yes" />
+        </Property>
+        <Property name="Com2">
+          <Type name="RS422/485" cts="yes" dtr="yes" mpi="yes" />
+        </Property>
+        <Property name="Usb" nums="1">yes</Property>
+        <Property name="Usb-microB" nums="1">yes</Property>
+        <Property name="Cf">no</Property>
+        <Property name="SoundAux">no</Property>
+        <Property name="VideoSound">no</Property>
+        <Property name="BackupMemory">128</Property>
+        <Property name="GamenMemory">32</Property>
+        <Property name="SystemUsed">2320</Property>
+        <Property name="FontArea">8</Property>
+        <Property name="SRamArea">192</Property>
+        <Property name="VMUnit">no</Property>
+        <Property name="DVIUnit">no</Property>
+        <Property name="VM3000Unit">no</Property>
+        <Property name="RGBUnit">no</Property>
+        <Property name="FtpServer">yes</Property>
+        <Property name="WebServer">no</Property>
+        <Property name="IoInnerBoard">0</Property>
+        <Property name="LogicState">2</Property>
+        <Property name="IoMaxConnect">0</Property>
+        <Property name="MaxGMU">0</Property>
+        <Property name="Modem">no</Property>
+        <Property name="PartsLimit">1024</Property>
+        <Property name="ExpandedPartsLimit">4000</Property>
+        <Property name="DeviceLimit">1152</Property>
+        <Property name="ExpandedDeviceLimit">4000</Property>
+        <Property name="SDeviceLimit">1152</Property>
+        <Property name="HmiPlatform">65536</Property>
+        <Property name="ExtendNand">no</Property>
+        <Property name="MemoryEnlargement">yes</Property>
+        <Property name="SupportExtensions">yes</Property>
+        <Property name="VerticalRotateType">CCW</Property>
+        <Property name="CsvDateFormat">yes</Property>
+        <Property name="IndirectPlc">0</Property>
+        <Property name="TouchPanel">analog</Property>
+        <Property name="KSpecies">0</Property>
+        <Property name="IlluminatedSwitch">yes</Property>
+        <Property name="TenkeyUnit">yes</Property>
+        <Property name="MaskTenkeyUnit">yes</Property>
+        <Property name="RemoteHMIMaxConnection">3</Property>
+        <Property name="RemovableSystemStorage">no</Property>
+        <Property name="Email">yes</Property>
+        <Property name="SystemKeypadSize">large</Property>
+      </Revision>
+    </Model>
+    <Model id="020B0F10" size="ET-65** Series" name="ET-6500WA01 WSVGA (1024*600)" inner_board_id="0" offline_name="ET6500WA01">
+      <Revision id="0" name="">
+        <Property name="Inchi">10.1</Property>
+        <Property name="Device">TFT</Property>
+        <Property name="Resolution">WSVGA</Property>
+        <Property name="Color">Color</Property>
+        <Property name="Scale">16777216</Property>
+        <Property name="Blink">0</Property>
+        <Property name="MaxAttach">2</Property>
+        <Property name="Ethernet" nums="1">yes</Property>
+        <Property name="Com1">
+          <Type name="RS232C" rts="yes" cts="yes" dtr="yes" dsr="yes" vcc="yes" />
+        </Property>
+        <Property name="Com2">
+          <Type name="RS422/485" cts="yes" dtr="yes" mpi="yes" />
+        </Property>
+        <Property name="Usb" nums="1">yes</Property>
+        <Property name="Usb-microB" nums="1">yes</Property>
+        <Property name="Cf">no</Property>
+        <Property name="SoundAux">no</Property>
+        <Property name="VideoSound">no</Property>
+        <Property name="BackupMemory">128</Property>
+        <Property name="GamenMemory">64</Property>
+        <Property name="SystemUsed">2320</Property>
+        <Property name="FontArea">8</Property>
+        <Property name="SRamArea">192</Property>
+        <Property name="VMUnit">no</Property>
+        <Property name="DVIUnit">no</Property>
+        <Property name="VM3000Unit">no</Property>
+        <Property name="RGBUnit">no</Property>
+        <Property name="FtpServer">yes</Property>
+        <Property name="WebServer">no</Property>
+        <Property name="IoInnerBoard">0</Property>
+        <Property name="LogicState">2</Property>
+        <Property name="IoMaxConnect">0</Property>
+        <Property name="MaxGMU">0</Property>
+        <Property name="Modem">no</Property>
+        <Property name="PartsLimit">1024</Property>
+        <Property name="ExpandedPartsLimit">4000</Property>
+        <Property name="DeviceLimit">1152</Property>
+        <Property name="ExpandedDeviceLimit">4000</Property>
+        <Property name="SDeviceLimit">1152</Property>
+        <Property name="HmiPlatform">65536</Property>
+        <Property name="ExtendNand">no</Property>
+        <Property name="MemoryEnlargement">yes</Property>
+        <Property name="SupportExtensions">yes</Property>
+        <Property name="VerticalRotateType">CCW</Property>
+        <Property name="CsvDateFormat">yes</Property>
+        <Property name="IndirectPlc">0</Property>
+        <Property name="TouchPanel">analog</Property>
+        <Property name="KSpecies">0</Property>
+        <Property name="IlluminatedSwitch">yes</Property>
+        <Property name="TenkeyUnit">yes</Property>
+        <Property name="MaskTenkeyUnit">yes</Property>
+        <Property name="RemoteHMIMaxConnection">3</Property>
+        <Property name="RemovableSystemStorage">no</Property>
+        <Property name="Email">yes</Property>
+        <Property name="SystemKeypadSize">large</Property>
+      </Revision>
+    </Model>
   </Series>
 </HmiInfo>
