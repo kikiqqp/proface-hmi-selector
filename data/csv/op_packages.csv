@@ -1,0 +1,26 @@
+﻿安裝程式,4.09.600,5.02,類型,安裝方式,內容,用途,判定,來源
+CHETSetup.exe,有,有,新增機種,HmiInstaller,ET-6400WA01、ET-6500WA01 的機種定義,安裝後 GP-Pro EX 的機種清單才有這兩台（附搜尋／排序功能的 ET6000）,確定,S_USER_OPFILES|S_USER_OP
+STSetup.exe,有,有,新增機種,HmiInstaller,ST-6600WA01 的機種定義,安裝後才有 ST-6600WA01（ATEX 等認證的客製 GP-Pro EX 版）,確定,S_USER_OPFILES|S_USER_OP
+ET5Setup.exe,無,有,新增機種,HmiInstaller,ET-5400WA、ET-5500WA 的機種定義,安裝後才有 ET5000 兩台；4.09.600 的 OP 資料夾沒有這個檔案,確定,S_USER_OPFILES
+MTSetup.exe,有,有,新增機種,HmiInstaller,GP-4301TTM（矩陣觸控）的機種定義,安裝後才有 GP-4301TTM,確定,S_USER_OPFILES
+TFSetup.exe,有,有,新增機種,HmiInstaller,GP-4501TTF、GP-4601TTF 的機種定義,安裝後才有這兩台,確定,S_USER_OPFILES
+HTKSetup.exe,有,有,新增機種,HmiInstaller,HTK4300V 的機種定義；4.09.600 版另含 HTK3300V,安裝後才有 HTK 機種,確定,S_USER_OPFILES
+AGPESetup.exe,有,無,新增機種,HmiInstaller,AGP-3300E 的機種定義,安裝後才有 AGP-3300E（只有 4.09.600 的 OP 資料夾有）,確定,S_USER_OPFILES
+ASTWSetup.exe,有,無,新增機種,HmiInstaller,AST-3301WB、AST-3301WS、AST-3501WT（ST3000W）的機種定義,4.09 的機種清單沒有 ST3000W，安裝後才有,確定,S_USER_OPFILES
+GCSetup.exe,有,無,新增機種,HmiInstaller,GC-4401W、GC-4408W、GC-4501W 的機種定義,4.09 的機種清單沒有 GC4000，安裝後才有,確定,S_USER_OPFILES|S_SE_KR_GCSETUP
+OSPSetup.exe,有,無,新增機種,HmiInstaller,OSP-P2W、PC/AT（IPC 類，機種群組名 OSP Series）的機種定義,安裝後才有這兩個 IPC 機種；OSP 推測為工具機控制器的客製機種,確定（OSP 含義為推測）,S_USER_OPFILES
+YTSetup.exe,有,無,新增機種,HmiInstaller,GP-4402WW、GP-4502WW 的機種定義,安裝後才能新建或開啟這兩台的專案,確定,S_USER_OPFILES|S_SE_KR_YTSETUP
+YTEMCSetup.exe,有,無,新增機種,HmiInstaller,GP-4402WW、GP-4502WW 的機種定義，另把 E-mail 設為可用,同 YTSetup，再加上 E-mail 功能,確定,S_USER_OPFILES
+EMCSetup.exe,有,有,開啟功能,HmiInstaller,GP-4114T、LT-4201TM、LT-4301TM、LT-4000M（DIO 與類比）的機種定義，E-mail 設為可用,安裝後這些機種才能設定 E-mail；原廠支援功能表仍寫不支援,確定（名稱 EMC 推測為 E-Mail）,S_USER_OPFILES
+FYKSetup.exe,有,有,機種改名,OptionSetup＋HmiInstaller,5 台機種的改名定義，另換掉 SYSTEM 資料夾的 SYSSETUP.CFG,把 GP-4301TW、GP-4501TW、GP-4301TM（模組型）、ST-6300TA、ST-6500TA 改名為 F5.7B、F10.4A、F5.7A、F5.7C、F10.4B，機器上顯示的機種名稱也跟著改；ST 兩台另開 Web Server、關 EZ LAN。推測為 OEM 客戶的貼牌版本,改名確定，用途推測,S_USER_OPFILES
+ExCPSetup.exe,有,有,重新登錄,HmiInstaller,SP5000 搭配 SP-5B40、SP-5B41x（Windows 版 Box）及 DC 電源轉接器的組合定義,內容與 XML 原有定義相同，推測是修復或重新登錄這些組合,推測,S_USER_OPFILES
+411XLowBrightSetup.exe,有,有,執行程式,OptionSetup,RUN411XM.PAK、RUN411XP.PAK，放到 SYSTEM 資料夾,推測為 GP4100 彩色機（GP-411x）低亮度背光版的 HMI 執行程式,推測,S_USER_OPFILES
+411XRegularBrightSetup.exe,有,有,執行程式,OptionSetup,RUN411XM.PAK、RUN411XP.PAK，放到 SYSTEM 資料夾,推測為 GP4100 彩色機（GP-411x）一般亮度版的 HMI 執行程式,推測,S_USER_OPFILES
+W3100ASetup.exe,有,有,執行程式,OptionSetup,RUN411XP.PAK、RUN4X0XY.PAK，放到 SYSTEM 資料夾,推測為某個客製機種（W3100A）的 HMI 執行程式,推測,S_USER_OPFILES
+SysScreenSetup.exe,有,有,系統畫面,OptionSetup,SYSSCREEN_L_0.dat，放到 SYSTEM 資料夾,推測為替換大尺寸機種的系統畫面（離線選單等）,推測,S_USER_OPFILES
+KCTSetup.exe,有,有,功能開關,OptionSetup,10 位元組的 KCT0001.bin，放到共用資料夾,推測為開啟某個客製功能的旗標檔,推測,S_USER_OPFILES
+YTCsvUploadSetup.exe,有,無,功能開關,OptionSetup,10 位元組的 YTCsvUpload0001.bin，放到共用資料夾,推測為開啟 CSV 上傳功能的旗標檔（YT 客戶用）,推測,S_USER_OPFILES
+230KDicSetup.exe,有,有,字典,OptionSetup（RAR 包裝）,230KDic.exe,推測為日文輸入法的 23 萬字字典（系統設定檔有 FEP_JP.DIC）,推測,S_USER_OPFILES
+50KDicSetup.exe,有,有,字典,OptionSetup（RAR 包裝）,50KDic.exe,推測為日文輸入法的 5 萬字字典,推測,S_USER_OPFILES
+WebContentsSetup.exe,有,有,網頁範本,RAR 包裝,templates\ja\viewer.html、templates\en\viewer.html,推測為網頁檢視器（Web 畫面）的範本,推測,S_USER_OPFILES
+MtoMScreenTransfer\GPPrjDiv.exe,有,有,工具,直接執行,GPPrjDiv 1.0.0.2（Schneider Electric Japan），讀取 .prx 專案，輸出到 CF 卡的 \USER\SCREEN,推測為「機器對機器畫面傳送」用的專案分割工具，把專案拆成記憶卡可傳的畫面資料,推測,S_USER_OPFILES

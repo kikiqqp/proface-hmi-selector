@@ -269,3 +269,4 @@ S_SP5000_LINEUP,SP5000 系列產品一覽（顯示模組與 Box 停售日期）,
 S_USER_OP,使用者提供（2026-12-11）：ET-6400WA01、ET-6500WA01 需安裝 OP 資料夾的 CHETSetup.exe，ST-6600WA01 需安裝 STSetup.exe,
 S_SE_KR_GCSETUP,施耐德電機韓國 FAQ：GC4000（GC-4401W、GC-4501W）在 GP-Pro EX 使用前需安裝 OP 資料夾的 GCSetup.exe,https://www.se.com/kr/ko/faqs/FA288677
 S_SE_KR_YTSETUP,施耐德電機韓國 FAQ：GP-4402WW、GP-4502WW 需安裝 OP 資料夾的 YTSetup.exe（GP-Pro EX 4.03.400 起）,https://www.se.com/kr/ko/faqs/FA288669
+S_USER_OPFILES,使用者提供的 GP-Pro EX 4.09.600 與 5.02 安裝目錄 OP 資料夾檔案（2026-12-11 解開檢視內容，未執行）,
