@@ -99,6 +99,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.card,.box,.cmp-wrap{background:color-mix(in srgb,var(--bg) 90%,transparent)}.side{background:color-mix(in srgb,var(--panel) 90%,transparent)}}
 .card.near{border-style:dashed}
 .card h3{margin:0;font-size:1.2rem;line-height:1.25}
+.ocd{font-size:.8rem;color:var(--muted);margin-top:.3rem;line-height:1.5;min-width:13.5rem}
 .oc{font-size:.85rem;color:var(--muted);margin-top:-.15rem;word-break:break-all}.oc b{color:var(--ink);font-weight:600;letter-spacing:.01em}
 .q{width:100%;box-sizing:border-box;padding:.6rem .85rem;border:1.5px solid var(--line);border-radius:.6rem;background:var(--bg);color:var(--ink);font-size:1rem;font-family:inherit}.q:focus{outline:2px solid var(--accent,#0f4c5c);outline-offset:1px}
 .qres{margin-top:.6rem}.qres .chip small{display:block;font-size:.78rem;color:var(--muted)}
@@ -265,7 +266,7 @@ const ocCard = m => { const l = ocList(m); if (!l.length) return '';
   return `訂購型號 <b>${esc(l[0].c)}</b>${l.length > 1 ? `　另有 ${l.length - 1} 個` : ''}`; };
 const ocTxt = m => ocList(m).map(o => o.c + (o.k ? '（' + (OCK[o.k] || o.k) + '）' : '')).join('、') || '未建檔';
 const ocBox = m => { const l = ocList(m);
-  return `<div class="box" style="grid-column:1/-1"><h3>原廠訂購型號</h3>${l.length ? `<table class="stack"><thead><tr><th>訂購型號</th><th>說明</th><th>銷售狀態</th><th>來源</th></tr></thead><tbody>${l.map(o => `<tr><td><b>${o.src.includes('S_OC_SPEC') ? `<a href="${esc(MEMW_URL(o.c))}" target="_blank" rel="noopener">${esc(o.c)}</a>` : esc(o.c)}</b></td><td>${esc([OCK[o.k] || o.k, o.n].filter(Boolean).join('，') || '')}</td><td>${o.st ? `<span class="pill ${OCPILL[o.st] || 's-'}">${esc(o.st)}</span>` : '<span class="meta">未標示</span>'}</td><td>${o.src.split('|').map(srcLink).join('、')}</td></tr>`).join('')}</tbody></table>` : '<span class="meta">尚未找到原廠訂購型號</span>'}
+  return `<div class="box" style="grid-column:1/-1"><h3>原廠訂購型號</h3>${l.length ? `<table class="stack"><thead><tr><th>訂購型號</th><th>說明</th><th>銷售狀態</th><th>來源</th></tr></thead><tbody>${l.map(o => `<tr><td><b>${o.src.includes('S_OC_SPEC') ? `<a href="${esc(MEMW_URL(o.c))}" target="_blank" rel="noopener">${esc(o.c)}</a>` : esc(o.c)}</b></td><td>${esc([OCK[o.k] || o.k, o.n].filter(Boolean).join('，') || '')}</td><td>${o.st ? `<span class="pill ${OCPILL[o.st] || 's-'}">${esc(o.st)}</span>` : '<span class="meta">未標示</span>'}${o.d ? `<div class="ocd">停售日<br>${o.d.split('；').map(esc).join('<br>')}</div>` : ''}</td><td>${o.src.split('|').map(srcLink).join('、')}</td></tr>`).join('')}</tbody></table>` : '<span class="meta">尚未找到原廠訂購型號</span>'}
    <p class="hint">GP-Pro EX 機種名稱：${esc(m.name)}${m.offlineName ? '（離線名稱 ' + esc(m.offlineName) + '）' : ''}。開專案時選這個機種；報價、下單用上面的訂購型號。</p></div>`; };
 const normQ = s => String(s || '').toUpperCase().replace(/[\s\-_()（）*＊＋+]/g, '');
 const HAY = new Map();
