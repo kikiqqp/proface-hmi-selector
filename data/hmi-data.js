@@ -1,5 +1,5 @@
 window.HMI_DATA = {
- "updated": "2026-12-11 11:20:40",
+ "updated": "2026-12-11 11:23:30",
  "sourceVersion": "5.02",
  "series": {
   "GP6000A": {
@@ -1300,6 +1300,283 @@ window.HMI_DATA = {
   }
  },
  "switches": [],
+ "opPackages": [
+  {
+   "p": "CHETSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "ET-6400WA01、ET-6500WA01 的機種定義",
+   "u": "安裝後 GP-Pro EX 的機種清單才有這兩台（附搜尋／排序功能的 ET6000）",
+   "j": "確定",
+   "src": "S_USER_OPFILES|S_USER_OP"
+  },
+  {
+   "p": "STSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "ST-6600WA01 的機種定義",
+   "u": "安裝後才有 ST-6600WA01（ATEX 等認證的客製 GP-Pro EX 版）",
+   "j": "確定",
+   "src": "S_USER_OPFILES|S_USER_OP"
+  },
+  {
+   "p": "ET5Setup.exe",
+   "v409": false,
+   "v502": true,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "ET-5400WA、ET-5500WA 的機種定義",
+   "u": "安裝後才有 ET5000 兩台；4.09.600 的 OP 資料夾沒有這個檔案",
+   "j": "確定",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "MTSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "GP-4301TTM（矩陣觸控）的機種定義",
+   "u": "安裝後才有 GP-4301TTM",
+   "j": "確定",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "TFSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "GP-4501TTF、GP-4601TTF 的機種定義",
+   "u": "安裝後才有這兩台",
+   "j": "確定",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "HTKSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "HTK4300V 的機種定義；4.09.600 版另含 HTK3300V",
+   "u": "安裝後才有 HTK 機種",
+   "j": "確定",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "AGPESetup.exe",
+   "v409": true,
+   "v502": false,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "AGP-3300E 的機種定義",
+   "u": "安裝後才有 AGP-3300E（只有 4.09.600 的 OP 資料夾有）",
+   "j": "確定",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "ASTWSetup.exe",
+   "v409": true,
+   "v502": false,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "AST-3301WB、AST-3301WS、AST-3501WT（ST3000W）的機種定義",
+   "u": "4.09 的機種清單沒有 ST3000W，安裝後才有",
+   "j": "確定",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "GCSetup.exe",
+   "v409": true,
+   "v502": false,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "GC-4401W、GC-4408W、GC-4501W 的機種定義",
+   "u": "4.09 的機種清單沒有 GC4000，安裝後才有",
+   "j": "確定",
+   "src": "S_USER_OPFILES|S_SE_KR_GCSETUP"
+  },
+  {
+   "p": "OSPSetup.exe",
+   "v409": true,
+   "v502": false,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "OSP-P2W、PC/AT（IPC 類，機種群組名 OSP Series）的機種定義",
+   "u": "安裝後才有這兩個 IPC 機種；OSP 推測為工具機控制器的客製機種",
+   "j": "確定（OSP 含義為推測）",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "YTSetup.exe",
+   "v409": true,
+   "v502": false,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "GP-4402WW、GP-4502WW 的機種定義",
+   "u": "安裝後才能新建或開啟這兩台的專案",
+   "j": "確定",
+   "src": "S_USER_OPFILES|S_SE_KR_YTSETUP"
+  },
+  {
+   "p": "YTEMCSetup.exe",
+   "v409": true,
+   "v502": false,
+   "t": "新增機種",
+   "how": "HmiInstaller",
+   "c": "GP-4402WW、GP-4502WW 的機種定義，另把 E-mail 設為可用",
+   "u": "同 YTSetup，再加上 E-mail 功能",
+   "j": "確定",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "EMCSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "開啟功能",
+   "how": "HmiInstaller",
+   "c": "GP-4114T、LT-4201TM、LT-4301TM、LT-4000M（DIO 與類比）的機種定義，E-mail 設為可用",
+   "u": "安裝後這些機種才能設定 E-mail；原廠支援功能表仍寫不支援",
+   "j": "確定（名稱 EMC 推測為 E-Mail）",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "FYKSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "機種改名",
+   "how": "OptionSetup＋HmiInstaller",
+   "c": "5 台機種的改名定義，另換掉 SYSTEM 資料夾的 SYSSETUP.CFG",
+   "u": "把 GP-4301TW、GP-4501TW、GP-4301TM（模組型）、ST-6300TA、ST-6500TA 改名為 F5.7B、F10.4A、F5.7A、F5.7C、F10.4B，機器上顯示的機種名稱也跟著改；ST 兩台另開 Web Server、關 EZ LAN。推測為 OEM 客戶的貼牌版本",
+   "j": "改名確定，用途推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "ExCPSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "重新登錄",
+   "how": "HmiInstaller",
+   "c": "SP5000 搭配 SP-5B40、SP-5B41x（Windows 版 Box）及 DC 電源轉接器的組合定義",
+   "u": "內容與 XML 原有定義相同，推測是修復或重新登錄這些組合",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "411XLowBrightSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "執行程式",
+   "how": "OptionSetup",
+   "c": "RUN411XM.PAK、RUN411XP.PAK，放到 SYSTEM 資料夾",
+   "u": "推測為 GP4100 彩色機（GP-411x）低亮度背光版的 HMI 執行程式",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "411XRegularBrightSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "執行程式",
+   "how": "OptionSetup",
+   "c": "RUN411XM.PAK、RUN411XP.PAK，放到 SYSTEM 資料夾",
+   "u": "推測為 GP4100 彩色機（GP-411x）一般亮度版的 HMI 執行程式",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "W3100ASetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "執行程式",
+   "how": "OptionSetup",
+   "c": "RUN411XP.PAK、RUN4X0XY.PAK，放到 SYSTEM 資料夾",
+   "u": "推測為某個客製機種（W3100A）的 HMI 執行程式",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "SysScreenSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "系統畫面",
+   "how": "OptionSetup",
+   "c": "SYSSCREEN_L_0.dat，放到 SYSTEM 資料夾",
+   "u": "推測為替換大尺寸機種的系統畫面（離線選單等）",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "KCTSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "功能開關",
+   "how": "OptionSetup",
+   "c": "10 位元組的 KCT0001.bin，放到共用資料夾",
+   "u": "推測為開啟某個客製功能的旗標檔",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "YTCsvUploadSetup.exe",
+   "v409": true,
+   "v502": false,
+   "t": "功能開關",
+   "how": "OptionSetup",
+   "c": "10 位元組的 YTCsvUpload0001.bin，放到共用資料夾",
+   "u": "推測為開啟 CSV 上傳功能的旗標檔（YT 客戶用）",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "230KDicSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "字典",
+   "how": "OptionSetup（RAR 包裝）",
+   "c": "230KDic.exe",
+   "u": "推測為日文輸入法的 23 萬字字典（系統設定檔有 FEP_JP.DIC）",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "50KDicSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "字典",
+   "how": "OptionSetup（RAR 包裝）",
+   "c": "50KDic.exe",
+   "u": "推測為日文輸入法的 5 萬字字典",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "WebContentsSetup.exe",
+   "v409": true,
+   "v502": true,
+   "t": "網頁範本",
+   "how": "RAR 包裝",
+   "c": "templates\\ja\\viewer.html、templates\\en\\viewer.html",
+   "u": "推測為網頁檢視器（Web 畫面）的範本",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  },
+  {
+   "p": "MtoMScreenTransfer\\GPPrjDiv.exe",
+   "v409": true,
+   "v502": true,
+   "t": "工具",
+   "how": "直接執行",
+   "c": "GPPrjDiv 1.0.0.2（Schneider Electric Japan），讀取 .prx 專案，輸出到 CF 卡的 \\USER\\SCREEN",
+   "u": "推測為「機器對機器畫面傳送」用的專案分割工具，把專案拆成記憶卡可傳的畫面資料",
+   "j": "推測",
+   "src": "S_USER_OPFILES"
+  }
+ ],
  "models": [
   {
    "key": "01001500||PFXGP6B40*",
@@ -1363,6 +1640,7 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6B40DI",
@@ -1512,6 +1790,7 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6540WCDI",
@@ -1664,6 +1943,7 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6540TMDI",
@@ -1816,6 +2096,7 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6640TMDI",
@@ -1968,6 +2249,7 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6640WCDI",
@@ -2120,6 +2402,7 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6740TMDI",
@@ -2272,6 +2555,7 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6740WCDI",
@@ -2420,6 +2704,7 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6840WCDI",
@@ -2572,6 +2857,7 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6940WCDI",
@@ -2711,6 +2997,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6300TAD",
@@ -2843,6 +3130,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6400TAD",
@@ -2975,6 +3263,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6500TAD",
@@ -3125,6 +3414,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6500TMD",
@@ -3263,6 +3553,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6600TAD",
@@ -3413,6 +3704,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP6600TMD",
@@ -3547,6 +3839,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGPH6400WAD",
@@ -3663,6 +3956,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGPH6500WCD",
@@ -3779,6 +4073,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXZCDADEXP1",
@@ -3919,6 +4214,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5400WAD",
@@ -4062,6 +4358,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5500WAD",
@@ -4205,6 +4502,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5500TPD",
@@ -4348,6 +4646,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5600TAD",
@@ -4491,6 +4790,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5600TPD",
@@ -4634,6 +4934,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5600WAD",
@@ -4777,6 +5078,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5660TPD",
@@ -4933,6 +5235,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5700TPD",
@@ -5076,6 +5379,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5700WCD",
@@ -5219,6 +5523,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5800WCD",
@@ -5363,6 +5668,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXZCDADEXP1",
@@ -5506,6 +5812,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5400WAD",
@@ -5652,6 +5959,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5500WAD",
@@ -5798,6 +6106,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5500TPD",
@@ -5943,6 +6252,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5600TAD",
@@ -6089,6 +6399,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5600TPD",
@@ -6235,6 +6546,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5600WAD",
@@ -6381,6 +6693,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5660TPD",
@@ -6540,6 +6853,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5700TPD",
@@ -6686,6 +7000,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5700WCD",
@@ -6832,6 +7147,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5800WCD",
@@ -7011,6 +7327,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXZCDADEXP1",
@@ -7197,6 +7525,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5400WAD",
@@ -7387,6 +7727,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5500WAD",
@@ -7577,6 +7929,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5500TPD",
@@ -7767,6 +8131,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5600TPD",
@@ -7957,6 +8333,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5600WAD",
@@ -8147,6 +8535,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5B40",
@@ -8348,6 +8748,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5700TPD",
@@ -8538,6 +8950,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXZCDADEXP1",
@@ -8736,6 +9160,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5400WAD",
@@ -8937,6 +9373,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5500WAD",
@@ -9138,6 +9586,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5500TPD",
@@ -9338,6 +9798,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5600TAD",
@@ -9539,6 +10011,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5600TPD",
@@ -9740,6 +10224,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5600WAD",
@@ -9941,6 +10437,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5660TPD",
@@ -10154,6 +10662,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5700TPD",
@@ -10355,6 +10875,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5700WCD",
@@ -10556,6 +11088,18 @@ window.HMI_DATA = {
      }
     ]
    },
+   "op": [
+    {
+     "p": "ExCPSetup.exe",
+     "a": "重新登錄",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "內容與 XML 原有定義相同"
+    }
+   ],
    "oc": [
     {
      "c": "PFXSP5800WCD",
@@ -10723,6 +11267,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5490WAD",
@@ -10864,6 +11409,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5690WAD",
@@ -11005,6 +11551,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSP5790WAD",
@@ -11138,6 +11685,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "GP4104G1D",
@@ -11293,6 +11841,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "GP4105G1D",
@@ -11448,6 +11997,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "GP4106G1D",
@@ -11603,6 +12153,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "GP4107G1D",
@@ -11753,6 +12304,18 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [
+    {
+     "p": "EMCSetup.exe",
+     "a": "開啟功能",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後才能設定 E-mail；原廠支援功能表仍寫不支援，本站以手冊為準"
+    }
+   ],
    "oc": [
     {
      "c": "PFXGP4114T2D",
@@ -11898,6 +12461,7 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4115T2D",
@@ -12039,6 +12603,7 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4115T3D",
@@ -12175,6 +12740,7 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4116T2D",
@@ -12316,6 +12882,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4201TAD",
@@ -12465,6 +13032,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "PFXGM4201TAD",
@@ -12608,6 +13176,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4201TADW",
@@ -12754,6 +13323,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4203TAD",
@@ -12907,6 +13477,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4301TAD",
@@ -13067,6 +13638,18 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F5.7A"
    },
+   "op": [
+    {
+     "p": "FYKSetup.exe",
+     "a": "機種改名",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後機種名稱改為 F5.7A"
+    }
+   ],
    "oc": [
     {
      "c": "PFXGM4301TAD",
@@ -13207,6 +13790,17 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "MTSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -13337,6 +13931,18 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F5.7B"
    },
+   "op": [
+    {
+     "p": "FYKSetup.exe",
+     "a": "機種改名",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後機種名稱改為 F5.7B"
+    }
+   ],
    "oc": [
     {
      "c": "PFXGP4301TADW",
@@ -13506,6 +14112,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4303TAD",
@@ -13651,6 +14258,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4311HTAD",
@@ -13811,6 +14419,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4401WADW",
@@ -13963,6 +14572,25 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "YTSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES|S_SE_KR_YTSETUP"
+    },
+    {
+     "p": "YTEMCSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "YTSetup 的另一版，另開 E-mail"
+    }
+   ],
    "oc": [
     {
      "c": "PFXGP4402WADW",
@@ -14109,6 +14737,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4401TAD",
@@ -14264,6 +14893,25 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "YTSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES|S_SE_KR_YTSETUP"
+    },
+    {
+     "p": "YTEMCSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "YTSetup 的另一版，另開 E-mail"
+    }
+   ],
    "oc": [
     {
      "c": "PFXGP4502WADW",
@@ -14410,6 +15058,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4501TAD",
@@ -14590,6 +15239,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4501TMD",
@@ -14744,6 +15394,17 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "TFSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -14874,6 +15535,18 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F10.4A"
    },
+   "op": [
+    {
+     "p": "FYKSetup.exe",
+     "a": "機種改名",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後機種名稱改為 F10.4A"
+    }
+   ],
    "oc": [
     {
      "c": "PFXGP4501TADW",
@@ -15039,6 +15712,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4503TAD",
@@ -15188,6 +15862,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4521TAA",
@@ -15328,6 +16003,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4601TAD",
@@ -15502,6 +16178,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4601TMD",
@@ -15656,6 +16333,17 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "TFSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -15783,6 +16471,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4603TAD",
@@ -15932,6 +16621,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4621TAD",
@@ -16068,6 +16758,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "PFXGP4G01DNWLS",
@@ -16206,6 +16897,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "PFXGM4B01D",
@@ -16332,6 +17024,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6200WADE",
@@ -16476,6 +17169,18 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F5.7C"
    },
+   "op": [
+    {
+     "p": "FYKSetup.exe",
+     "a": "機種改名",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後機種名稱改為 F5.7C"
+    }
+   ],
    "oc": [
     {
      "c": "PFXST6300TADE",
@@ -16608,6 +17313,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6400WADE",
@@ -16749,6 +17455,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6500WADE",
@@ -16900,6 +17607,18 @@ window.HMI_DATA = {
    "xmlAlias": {
     "5.02": "F10.4B"
    },
+   "op": [
+    {
+     "p": "FYKSetup.exe",
+     "a": "機種改名",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後機種名稱改為 F10.4B"
+    }
+   ],
    "oc": [
     {
      "c": "PFXST6500TADE",
@@ -17033,6 +17752,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6600WADE",
@@ -17174,6 +17894,17 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "STSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES|S_USER_OP"
+    }
+   ],
    "oc": [
     {
      "c": "PFXST6600WADE01",
@@ -17317,6 +18048,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6700WADE",
@@ -17452,6 +18184,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6200AWADI",
@@ -17557,6 +18290,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6400AWADI",
@@ -17662,6 +18396,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6500AWADI",
@@ -17767,6 +18502,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6600AWADI",
@@ -17872,6 +18608,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXST6700AWADI",
@@ -17980,6 +18717,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSTM6200WADE",
@@ -18116,6 +18854,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSTM6400WADE",
@@ -18252,6 +18991,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSTM6B00DE",
@@ -18377,6 +19117,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [
     {
      "c": "PFXSTC6300TADDKE",
@@ -18512,6 +19253,7 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [],
    "oc": [
     {
      "c": "PFXET6400WAD",
@@ -18651,6 +19393,17 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [
+    {
+     "p": "CHETSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES|S_USER_OP"
+    }
+   ],
    "oc": [
     {
      "c": "PFXET6400WAD01",
@@ -18782,6 +19535,7 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [],
    "oc": [
     {
      "c": "PFXET6500WAD",
@@ -18921,6 +19675,17 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [
+    {
+     "p": "CHETSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES|S_USER_OP"
+    }
+   ],
    "oc": [
     {
      "c": "PFXET6500WAD01",
@@ -19052,6 +19817,7 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [],
    "oc": [
     {
      "c": "PFXET6600WAD",
@@ -19191,6 +19957,7 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [],
    "oc": [
     {
      "c": "PFXET6700WAD",
@@ -19325,6 +20092,16 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [
+    {
+     "p": "ET5Setup.exe",
+     "a": "新增機種",
+     "v": [
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [
     {
      "c": "PFXET5400WAD",
@@ -19443,6 +20220,16 @@ window.HMI_DATA = {
     "5.02": "free"
    },
    "statusLatest": "free",
+   "op": [
+    {
+     "p": "ET5Setup.exe",
+     "a": "新增機種",
+     "v": [
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [
     {
      "c": "PFXET5500WAD",
@@ -19562,6 +20349,18 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "EMCSetup.exe",
+     "a": "開啟功能",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後才能設定 E-mail；原廠支援功能表仍寫不支援，本站以手冊為準"
+    }
+   ],
    "oc": [
     {
      "c": "PFXLM4201TADAK",
@@ -19703,6 +20502,18 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "EMCSetup.exe",
+     "a": "開啟功能",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後才能設定 E-mail；原廠支援功能表仍寫不支援，本站以手冊為準"
+    }
+   ],
    "oc": [
     {
      "c": "PFXLM4201TADDK",
@@ -19844,6 +20655,18 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "EMCSetup.exe",
+     "a": "開啟功能",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後才能設定 E-mail；原廠支援功能表仍寫不支援，本站以手冊為準"
+    }
+   ],
    "oc": [
     {
      "c": "PFXLM4301TADAK",
@@ -19985,6 +20808,18 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "EMCSetup.exe",
+     "a": "開啟功能",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後才能設定 E-mail；原廠支援功能表仍寫不支援，本站以手冊為準"
+    }
+   ],
    "oc": [
     {
      "c": "PFXLM4301TADDK",
@@ -20126,6 +20961,18 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "EMCSetup.exe",
+     "a": "開啟功能",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後才能設定 E-mail；原廠支援功能表仍寫不支援，本站以手冊為準"
+    }
+   ],
    "oc": [
     {
      "c": "PFXLM4B01DAK",
@@ -20258,6 +21105,18 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "EMCSetup.exe",
+     "a": "開啟功能",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES",
+     "n": "安裝後才能設定 E-mail；原廠支援功能表仍寫不支援，本站以手冊為準"
+    }
+   ],
    "oc": [
     {
      "c": "PFXLM4B01DDK",
@@ -20393,6 +21252,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "GCSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES|S_SE_KR_GCSETUP"
+    }
+   ],
    "oc": [
     {
      "c": "PFXGE4401WAD",
@@ -20521,6 +21390,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "GCSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES|S_SE_KR_GCSETUP"
+    }
+   ],
    "oc": [
     {
      "c": "PFXGE4408WAD",
@@ -20645,6 +21524,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "GCSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES|S_SE_KR_GCSETUP"
+    }
+   ],
    "oc": [
     {
      "c": "PFXGE4501WAD",
@@ -20766,6 +21655,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3200-A1-D24",
@@ -20902,6 +21792,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3200-T1-D24",
@@ -21043,6 +21934,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "AGPESetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -21165,6 +22066,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300H-L1-D24-＊＊＊-＊＊＊",
@@ -21299,6 +22201,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300H-S1-D24-＊＊＊-＊＊＊",
@@ -21439,6 +22342,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-L1-D24",
@@ -21603,6 +22507,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-L1-D24-CA1M",
@@ -21755,6 +22660,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-L1-D24-D81C",
@@ -21923,6 +22829,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-L1-D24-FN1M",
@@ -22081,6 +22988,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-S1-D24",
@@ -22245,6 +23153,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-S1-D24-CA1M",
@@ -22383,6 +23292,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-S1-D24-D81C",
@@ -22551,6 +23461,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-T1-D24-CA1M",
@@ -22710,6 +23621,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-T1-D24-D81C",
@@ -22873,6 +23785,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-T1-D24-FN1M",
@@ -23006,6 +23919,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3300-T1-D24",
@@ -23176,6 +24090,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3301-L1-D24",
@@ -23324,6 +24239,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3301-S1-D24",
@@ -23476,6 +24392,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3302-B1-D24",
@@ -23624,6 +24541,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3310H-T1-D24-＊＊＊-＊＊＊",
@@ -23762,6 +24680,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3310-T1-D24",
@@ -23912,6 +24831,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3360-T1-D24",
@@ -24066,6 +24986,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3400-S1-D24",
@@ -24225,6 +25146,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3400-S1-D24-CA1M",
@@ -24358,6 +25280,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3400-S1-D24-D81C",
@@ -24505,6 +25428,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3400-T1-D24",
@@ -24638,6 +25562,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3400-T1-D24-CA1M",
@@ -24786,6 +25711,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3400-T1-D24-D81C",
@@ -24944,6 +25870,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3400-T1-D24-FN1M",
@@ -25089,6 +26016,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3450-T1-D24",
@@ -25243,6 +26171,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3500-L1-D24",
@@ -25397,6 +26326,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3500-L1-D24-D81C",
@@ -25539,6 +26469,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3500-S1-AF",
@@ -25716,6 +26647,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3500-S1-AF-CA1M",
@@ -25847,6 +26779,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3500-S1-AF-D81C",
@@ -26022,6 +26955,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3500-T1-AF",
@@ -26200,6 +27134,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3500-T1-AF-CA1M",
@@ -26360,6 +27295,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3500-T1-AF-D81C",
@@ -26544,6 +27480,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3500-T1-AF-FN1M",
@@ -26704,6 +27641,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3510-T1-AF",
@@ -26857,6 +27795,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3510-T1-AF-CA1M",
@@ -27002,6 +27941,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3550-T1-AF",
@@ -27149,6 +28089,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3560-T1-AF",
@@ -27297,6 +28238,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3600-T1-AF",
@@ -27488,6 +28430,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3600-T1-AF-D81C",
@@ -27669,6 +28612,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3600-T1-AF-FN1M",
@@ -27822,6 +28766,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3600-T1-AF-CA1M",
@@ -27990,6 +28935,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3650-T1-AF",
@@ -28155,6 +29101,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AGP3750-T1-AF",
@@ -28304,6 +29251,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "LT3201-A1-D24-C",
@@ -28452,6 +29400,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "LT3300-L1-D24-C",
@@ -28605,6 +29554,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "LT3300-S1-D24-C",
@@ -28758,6 +29708,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "LT3300-T1-D24-C",
@@ -28906,6 +29857,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "LT3301-L1-D24-C",
@@ -29063,6 +30015,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AST3201-A1-D24",
@@ -29201,6 +30154,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AST3211-A1-D24",
@@ -29339,6 +30293,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AST3301-B1-D24",
@@ -29483,6 +30438,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AST3301-S1-D24",
@@ -29627,6 +30583,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AST3301-T1-D24",
@@ -29777,6 +30734,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AST3302-B1-D24",
@@ -29927,6 +30885,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AST3401-T1-D24",
@@ -30071,6 +31030,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AST3501-C1-AF",
@@ -30238,6 +31198,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [
     {
      "c": "AST3501-T1-AF",
@@ -30404,6 +31365,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "ASTWSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [
     {
      "c": "AST3301W-B1-D24",
@@ -30528,6 +31499,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "ASTWSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [
     {
      "c": "AST3301W-S1-D24",
@@ -30652,6 +31633,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "ASTWSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [
     {
      "c": "AST3501W-T1-D24",
@@ -30774,6 +31765,17 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [
+    {
+     "p": "HTKSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600",
+      "5.02"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [],
    "rtc": {
     "s": "unknown",
@@ -30876,6 +31878,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "HTKSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [],
    "rtc": {
     "s": "unknown",
@@ -31013,6 +32025,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "OSPSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -31159,6 +32181,16 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [
+    {
+     "p": "OSPSetup.exe",
+     "a": "新增機種",
+     "v": [
+      "4.09.600"
+     ],
+     "src": "S_USER_OPFILES"
+    }
+   ],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -31307,6 +32339,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -31455,6 +32488,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -31603,6 +32637,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -31751,6 +32786,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -31899,6 +32935,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -32047,6 +33084,7 @@ window.HMI_DATA = {
     "5.02": "full"
    },
    "statusLatest": "full",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -32196,6 +33234,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -32344,6 +33383,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -32492,6 +33532,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -32640,6 +33681,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -32788,6 +33830,7 @@ window.HMI_DATA = {
     "5.02": "open-only"
    },
    "statusLatest": "open-only",
+   "op": [],
    "oc": [],
    "rtc": {
     "s": "yes",
@@ -32909,6 +33952,7 @@ window.HMI_DATA = {
     "to": "AGP-3300L、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2300-LG41-24V",
@@ -33059,6 +34103,7 @@ window.HMI_DATA = {
     "to": "AGP-3300S、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2300-SC41-24V",
@@ -33197,6 +34242,7 @@ window.HMI_DATA = {
     "to": "AGP-3300T、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2300-TC41-24V",
@@ -33331,6 +34377,7 @@ window.HMI_DATA = {
     "to": "AST-3301B、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2301-LG41-24V",
@@ -33471,6 +34518,7 @@ window.HMI_DATA = {
     "to": "AST-3301S、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2301-SC41-24V",
@@ -33611,6 +34659,7 @@ window.HMI_DATA = {
     "to": "AST-3301S、GP-4301TM、GP-4301TW、GP-4301T",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2301-TC41-24V",
@@ -33761,6 +34810,7 @@ window.HMI_DATA = {
     "to": "AGP-3400T、GP-4401T",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2400-TC41-24V",
@@ -33899,6 +34949,7 @@ window.HMI_DATA = {
     "to": "AGP-3500L、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2500-LG41-24V",
@@ -34056,6 +35107,7 @@ window.HMI_DATA = {
     "to": "AGP-3500S、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2500-SC41-24V",
@@ -34219,6 +35271,7 @@ window.HMI_DATA = {
     "to": "AGP-3500T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）；視訊視窗（V-tag）無法轉換",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2500-TC11",
@@ -34382,6 +35435,7 @@ window.HMI_DATA = {
     "to": "AGP-3500T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）；視訊視窗（V-tag）無法轉換",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2500-TC41-24V",
@@ -34545,6 +35599,7 @@ window.HMI_DATA = {
     "to": "AGP-3600T、GP-4601T（類比觸控）、GP-4601T（矩陣式觸控）；視訊視窗（V-tag）無法轉換",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2600-TC11",
@@ -34697,6 +35752,7 @@ window.HMI_DATA = {
     "to": "AGP-3600T、GP-4601T（類比觸控）、GP-4601T（矩陣式觸控）；視訊視窗（V-tag）無法轉換",
     "src": "S_CONV_GP2000"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP2600-TC41-24V",
@@ -34845,6 +35901,7 @@ window.HMI_DATA = {
     "to": "AST-3302B、GP-4301TW、GP-4301TM、GP-4301T",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP37W2-BG41-24V",
@@ -34986,6 +36043,7 @@ window.HMI_DATA = {
     "to": "AST-3501C、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP470-EG11",
@@ -35132,6 +36190,7 @@ window.HMI_DATA = {
     "to": "AST-3501C、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP470-EG21-24VP",
@@ -35278,6 +36337,7 @@ window.HMI_DATA = {
     "to": "AST-3501C、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP470-EG31-24V",
@@ -35424,6 +36484,7 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP570-SC11",
@@ -35571,6 +36632,7 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP570-SC21-24VP",
@@ -35718,6 +36780,7 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP570-SC31-24V",
@@ -35865,6 +36928,7 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP570-TC11",
@@ -36012,6 +37076,7 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP570-TC21-24VP",
@@ -36159,6 +37224,7 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP570-TC31-24V",
@@ -36306,6 +37372,7 @@ window.HMI_DATA = {
     "to": "AST-3501T、GP-4501TW、GP-4501T（類比觸控）、GP-4501T（矩陣式觸控）",
     "src": "S_CONV_GP70"
    },
+   "op": [],
    "oc": [
     {
      "c": "GP571-TC11",
