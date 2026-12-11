@@ -1,5 +1,5 @@
 window.HMI_DATA = {
- "updated": "2026-12-11 11:00:07",
+ "updated": "2026-12-11 11:20:40",
  "sourceVersion": "5.02",
  "series": {
   "GP6000A": {
@@ -1293,6 +1293,10 @@ window.HMI_DATA = {
   "S_SE_KR_YTSETUP": {
    "title": "施耐德電機韓國 FAQ：GP-4402WW、GP-4502WW 需安裝 OP 資料夾的 YTSetup.exe（GP-Pro EX 4.03.400 起）",
    "url": "https://www.se.com/kr/ko/faqs/FA288669"
+  },
+  "S_USER_OPFILES": {
+   "title": "使用者提供的 GP-Pro EX 4.09.600 與 5.02 安裝目錄 OP 資料夾檔案（2026-12-11 解開檢視內容，未執行）",
+   "url": ""
   }
  },
  "switches": [],
