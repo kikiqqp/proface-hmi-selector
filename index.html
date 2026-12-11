@@ -852,7 +852,7 @@ function renderOp() {
      <table class="stack opt"><thead><tr><th>檔案</th><th>OP 版本</th><th>內容與用途</th><th>判定</th><th>相關機種</th></tr></thead><tbody>
      ${P.map(p => { const r = rel(p.p); return `<tr><td>${esc(p.p)}<span class="meta">${esc(p.t)}｜${esc(p.how)}</span></td><td class="opv">${[p.v409 ? '4.09.600' : '', p.v502 ? '5.02' : ''].filter(Boolean).join('<br>')}</td><td>${esc(p.u)}<span class="meta">內容：${esc(p.c)}</span></td><td><span class="pill ${JUD(p.j)}">${esc(p.j)}</span></td><td>${r.length ? r.map(m => `<button class="chip" data-open="${esc(m.key)}">${esc(isSP(m) ? spDisp(m) + '＋' + spBox(m) : clean(m.name))}${ocList(m).length ? ` <small>${esc((ocList(m).find(o => o.k !== 'Box') || ocList(m)[0]).c)}</small>` : ''}</button>`).join(' ') : '<span class="meta">無</span>'}</td></tr>`; }).join('')}
      </tbody></table>
-     <p class="hint">「確定」：解開檔案後直接看到的內容（機種定義、檔案清單）；「推測」：依檔名與內容推斷，原廠沒有公開說明，請以 Pro-face 窗口回覆為準。只解開檢視，沒有執行任何程式。</p></div>
+     <p class="hint">「確定」：OP 檔案內容可直接看到的部分（機種定義、檔案清單）；「推測」：依檔名與內容推斷，原廠沒有公開說明，請以 Pro-face 窗口回覆為準。</p></div>
     <div class="box" style="grid-column:1/-1"><h3>資料來源</h3><ul class="src">${srcs.map(x => `<li>${srcLink(x)}</li>`).join('')}</ul></div>
    </div>`;
 }
