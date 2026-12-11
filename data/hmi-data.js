@@ -1,5 +1,5 @@
 window.HMI_DATA = {
- "updated": "2026-12-11 10:59:14",
+ "updated": "2026-12-11 11:00:07",
  "sourceVersion": "5.02",
  "series": {
   "GP6000A": {
@@ -1281,6 +1281,18 @@ window.HMI_DATA = {
   "S_SP5000_LINEUP": {
    "title": "SP5000 系列產品一覽（顯示模組與 Box 停售日期）",
    "url": "https://www.proface.com/en/product/hmi/sp5000/lineup"
+  },
+  "S_USER_OP": {
+   "title": "使用者提供（2026-12-11）：ET-6400WA01、ET-6500WA01 需安裝 OP 資料夾的 CHETSetup.exe，ST-6600WA01 需安裝 STSetup.exe",
+   "url": ""
+  },
+  "S_SE_KR_GCSETUP": {
+   "title": "施耐德電機韓國 FAQ：GC4000（GC-4401W、GC-4501W）在 GP-Pro EX 使用前需安裝 OP 資料夾的 GCSetup.exe",
+   "url": "https://www.se.com/kr/ko/faqs/FA288677"
+  },
+  "S_SE_KR_YTSETUP": {
+   "title": "施耐德電機韓國 FAQ：GP-4402WW、GP-4502WW 需安裝 OP 資料夾的 YTSetup.exe（GP-Pro EX 4.03.400 起）",
+   "url": "https://www.se.com/kr/ko/faqs/FA288669"
   }
  },
  "switches": [],
@@ -13950,8 +13962,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4402WADW",
-     "src": "S_DC_PFXGP4402WADW",
-     "st": "已停售"
+     "src": "S_DC_PFXGP4402WADW|S_SE_KR_YTSETUP",
+     "st": "已停售",
+     "n": "GP-Pro EX 4.03.400 起支援；需先關閉 GP-Pro EX，安裝GP-Pro EX 安裝目錄的 OP 資料夾（隱藏資料夾，例如 C:\\Program Files (x86)\\Pro-face\\GP-Pro EX 4.**\\OP）內的 YTSetup.exe 才能新建或開啟此機種的專案"
     }
    ],
    "rtc": {
@@ -14250,8 +14263,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4502WADW",
-     "src": "S_DC_PFXGP4502WADW",
-     "st": "已停售"
+     "src": "S_DC_PFXGP4502WADW|S_SE_KR_YTSETUP",
+     "st": "已停售",
+     "n": "GP-Pro EX 4.03.400 起支援；需先關閉 GP-Pro EX，安裝GP-Pro EX 安裝目錄的 OP 資料夾（隱藏資料夾，例如 C:\\Program Files (x86)\\Pro-face\\GP-Pro EX 4.**\\OP）內的 YTSetup.exe 才能新建或開啟此機種的專案"
     }
    ],
    "rtc": {
@@ -17159,10 +17173,10 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXST6600WADE01",
-     "src": "S_OC_SPEC|S_ST6000_LINEUP",
+     "src": "S_OC_SPEC|S_ST6000_LINEUP|S_USER_OP",
      "st": "已公告停售",
      "d": "歐盟 2027/10/01；其他地區 2028/12/15（台灣屬其他地區）（認證機種）",
-     "n": "GP-Pro EX 客製版（ATEX）"
+     "n": "GP-Pro EX 客製版（ATEX）；GP-Pro EX 需先安裝GP-Pro EX 安裝目錄的 OP 資料夾（隱藏資料夾，例如 C:\\Program Files (x86)\\Pro-face\\GP-Pro EX 4.**\\OP）內的 STSetup.exe 才能選這個機種"
     }
    ],
    "rtc": {
@@ -18636,8 +18650,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXET6400WAD01",
-     "src": "S_OC_SPEC",
-     "st": "現行"
+     "src": "S_OC_SPEC|S_USER_OP",
+     "st": "現行",
+     "n": "附搜尋／排序功能（原廠規格頁：with Search/Sort）；GP-Pro EX 需先安裝GP-Pro EX 安裝目錄的 OP 資料夾（隱藏資料夾，例如 C:\\Program Files (x86)\\Pro-face\\GP-Pro EX 4.**\\OP）內的 CHETSetup.exe 才能選這個機種"
     }
    ],
    "rtc": {
@@ -18905,8 +18920,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXET6500WAD01",
-     "src": "S_OC_SPEC",
-     "st": "現行"
+     "src": "S_OC_SPEC|S_USER_OP",
+     "st": "現行",
+     "n": "附搜尋／排序功能（原廠規格頁：with Search/Sort）；GP-Pro EX 需先安裝GP-Pro EX 安裝目錄的 OP 資料夾（隱藏資料夾，例如 C:\\Program Files (x86)\\Pro-face\\GP-Pro EX 4.**\\OP）內的 CHETSetup.exe 才能選這個機種"
     }
    ],
    "rtc": {
@@ -20376,9 +20392,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGE4401WAD",
-     "src": "S_OC_SPEC",
+     "src": "S_OC_SPEC|S_SE_KR_GCSETUP",
      "st": "已停售",
-     "n": "型號開頭是 GE，不是 GC"
+     "n": "型號開頭是 GE，不是 GC；GP-Pro EX 需先安裝GP-Pro EX 安裝目錄的 OP 資料夾（隱藏資料夾，例如 C:\\Program Files (x86)\\Pro-face\\GP-Pro EX 4.**\\OP）內的 GCSetup.exe 才能新建或開啟此機種的專案"
     }
    ],
    "rtc": {
@@ -20628,9 +20644,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGE4501WAD",
-     "src": "S_OC_SPEC",
+     "src": "S_OC_SPEC|S_SE_KR_GCSETUP",
      "st": "已停售",
-     "n": "型號開頭是 GE，不是 GC"
+     "n": "型號開頭是 GE，不是 GC；GP-Pro EX 需先安裝GP-Pro EX 安裝目錄的 OP 資料夾（隱藏資料夾，例如 C:\\Program Files (x86)\\Pro-face\\GP-Pro EX 4.**\\OP）內的 GCSetup.exe 才能新建或開啟此機種的專案"
     }
    ],
    "rtc": {
