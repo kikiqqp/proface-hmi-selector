@@ -1,5 +1,5 @@
 window.HMI_DATA = {
- "updated": "2026-12-08 13:23:13",
+ "updated": "2026-12-11 10:35:50",
  "sourceVersion": "5.02",
  "series": {
   "GP6000A": {
@@ -1103,7 +1103,7 @@ window.HMI_DATA = {
    "url": "https://www.proface.com/media/61236"
   },
   "S_ST6000_LINEUP": {
-   "title": "ST6000 系列產品一覽（含 2nd Gen 與第一代寬螢幕停售日期）",
+   "title": "ST6000 系列產品一覽（含 2nd Gen；第一代寬螢幕與認證機種停售日期：歐盟與其他地區）",
    "url": "https://www.proface.com/en/product/hmi/st6000/lineup"
   },
   "S_BLUE_WN": {
@@ -1261,6 +1261,26 @@ window.HMI_DATA = {
   "S_SPEC_STM6B00DE": {
    "title": "PFXSTM6B00DE 原廠規格頁（STM-6B00 GP-Pro EX 版：應用記憶體 64 MB、備份 320 KB、內建即時時鐘、電池可由使用者更換）",
    "url": "https://www.proface.com/en/product/spec/PFXSTM6B00DE"
+  },
+  "S_STM6000_LINEUP": {
+   "title": "STM6000 系列產品一覽（停售日期：歐盟與其他地區）",
+   "url": "https://www.proface.com/en/product/hmi/stm6000/lineup"
+  },
+  "S_ET6000_LINEUP": {
+   "title": "ET6000 系列產品一覽（停售日期：歐盟與其他地區）",
+   "url": "https://www.proface.com/en/product/hmi/et6000/lineup"
+  },
+  "S_GP4100_LINEUP": {
+   "title": "GP4100 系列產品一覽（彩色機停售日期：歐盟與其他地區）",
+   "url": "https://www.proface.com/en/product/hmi/gp4100/lineup"
+  },
+  "S_GP4000_LINEUP": {
+   "title": "GP4000 系列產品一覽（標準機種停售日期）",
+   "url": "https://www.proface.com/en/product/hmi/gp4000/lineup"
+  },
+  "S_SP5000_LINEUP": {
+   "title": "SP5000 系列產品一覽（顯示模組與 Box 停售日期）",
+   "url": "https://www.proface.com/en/product/hmi/sp5000/lineup"
   }
  },
  "switches": [],
@@ -3752,9 +3772,9 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行",
+     "st": "已公告停售",
      "n": "搭配 DC 電源轉接器"
     }
    ],
@@ -3885,15 +3905,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5400WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -4026,15 +4046,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5500WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -4167,15 +4187,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5500TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -4308,15 +4328,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600TAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -4449,15 +4469,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -4590,15 +4610,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -4737,9 +4757,9 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -4886,15 +4906,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5700TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -5027,15 +5047,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5700WCD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -5168,15 +5188,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5800WCD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B00",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -5316,9 +5336,9 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行",
+     "st": "已公告停售",
      "n": "搭配 DC 電源轉接器"
     }
    ],
@@ -5452,15 +5472,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5400WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -5596,15 +5616,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5500WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -5740,15 +5760,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5500TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -5883,15 +5903,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600TAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -6027,15 +6047,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -6171,15 +6191,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -6321,9 +6341,9 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -6473,15 +6493,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5700TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -6617,15 +6637,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5700WCD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -6761,15 +6781,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5800WCD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B10",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "Box",
-     "st": "現行"
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -7124,7 +7144,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5400WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -7313,9 +7333,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5500WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B40",
@@ -7502,7 +7522,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5500TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -7691,7 +7711,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -7880,7 +7900,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -8270,7 +8290,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5700TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -8472,17 +8492,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
      "st": "已公告停售",
-     "n": "搭配 DC 電源轉接器"
+     "n": "搭配 DC 電源轉接器；英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
      "st": "已公告停售",
-     "n": "搭配 DC 電源轉接器"
+     "n": "搭配 DC 電源轉接器；英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -8655,7 +8675,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5400WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -8667,15 +8687,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -8851,9 +8873,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5500WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B41",
@@ -8863,15 +8885,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -9047,7 +9071,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5500TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -9059,15 +9083,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -9242,7 +9268,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600TAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -9254,15 +9280,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -9438,7 +9466,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -9450,15 +9478,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -9634,7 +9664,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5600WAD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -9646,15 +9676,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -9842,15 +9874,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -10039,7 +10073,7 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5700TPD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
      "st": "已公告停售"
     },
@@ -10051,15 +10085,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -10235,9 +10271,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5700WCD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B41",
@@ -10247,15 +10283,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -10431,9 +10469,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSP5800WCD",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP",
      "k": "顯示模組",
-     "st": "現行"
+     "st": "已公告停售"
     },
     {
      "c": "PFXSP5B41",
@@ -10443,15 +10481,17 @@ window.HMI_DATA = {
     },
     {
      "c": "PFXSP5B411",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     },
     {
      "c": "PFXSP5B412",
-     "src": "S_MAN_SP5000",
+     "src": "S_MAN_SP5000|S_SP5000_LINEUP|S_OC_SPEC",
      "k": "Box",
-     "st": "已公告停售"
+     "st": "已公告停售",
+     "n": "英文規格頁寫停售 2027/09/30、停修 2031/10/01"
     }
    ],
    "rtc": {
@@ -11623,8 +11663,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4114T2D",
-     "src": "S_MAN_GP4000",
-     "st": "現行"
+     "src": "S_MAN_GP4000|S_GP4100_LINEUP",
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -11695,7 +11735,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4114T2D",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_GP4100_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "yes",
@@ -11759,8 +11807,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4115T2D",
-     "src": "S_MAN_GP4000",
-     "st": "現行"
+     "src": "S_MAN_GP4000|S_GP4100_LINEUP",
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -11827,7 +11875,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4115T2D",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_GP4100_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "yes",
@@ -11891,8 +11947,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4115T3D",
-     "src": "S_MAN_GP4000",
-     "st": "現行"
+     "src": "S_MAN_GP4000|S_GP4100_LINEUP",
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -11954,7 +12010,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4115T3D",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_GP4100_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "yes",
@@ -12018,8 +12082,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4116T2D",
-     "src": "S_MAN_GP4000",
-     "st": "現行"
+     "src": "S_MAN_GP4000|S_GP4100_LINEUP",
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -12086,7 +12150,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4116T2D",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_GP4100_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "yes",
@@ -12741,9 +12813,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4301TAD",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "DC 電源"
+     "n": "DC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     },
     {
      "c": "PFXGP4301TADC",
@@ -12824,7 +12896,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4301TAD",
+     "eos": "2027/10/01",
+     "eor": "",
+     "src": "S_GP4000_LINEUP|S_OC_SPEC",
+     "n": "原廠產品線頁未分地區；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，請向 Pro-face 確認"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "ended",
@@ -13331,9 +13411,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4303TAD",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "DC 電源"
+     "n": "DC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     }
    ],
    "rtc": {
@@ -13402,7 +13482,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4303TAD",
+     "eos": "2027/10/01",
+     "eor": "",
+     "src": "S_GP4000_LINEUP|S_OC_SPEC",
+     "n": "原廠產品線頁未分地區；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，請向 Pro-face 確認"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "ended",
@@ -13924,9 +14012,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4401TAD",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "DC 電源"
+     "n": "DC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     },
     {
      "c": "PFXGP4401TADR",
@@ -14001,7 +14089,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4401TAD",
+     "eos": "2027/10/01",
+     "eor": "",
+     "src": "S_GP4000_LINEUP|S_OC_SPEC",
+     "n": "原廠產品線頁未分地區；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，請向 Pro-face 確認"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "ended",
@@ -14215,15 +14311,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4501TAD",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "DC 電源"
+     "n": "DC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     },
     {
      "c": "PFXGP4501TAA",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "AC 電源"
+     "n": "AC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     },
     {
      "c": "PFXGP4501TADC",
@@ -14316,7 +14412,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4501TAA／PFXGP4501TAD",
+     "eos": "2027/10/01",
+     "eor": "",
+     "src": "S_GP4000_LINEUP|S_OC_SPEC",
+     "n": "原廠產品線頁未分地區；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，請向 Pro-face 確認"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "ended",
@@ -14385,15 +14489,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4501TMD",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "DC 電源"
+     "n": "DC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     },
     {
      "c": "PFXGP4501TMA",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "AC 電源"
+     "n": "AC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     }
    ],
    "rtc": {
@@ -14462,7 +14566,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4501TMA／PFXGP4501TMD",
+     "eos": "2027/10/01",
+     "eor": "",
+     "src": "S_GP4000_LINEUP|S_OC_SPEC",
+     "n": "原廠產品線頁未分地區；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，請向 Pro-face 確認"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "ended",
@@ -14824,9 +14936,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4503TAD",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "DC 電源"
+     "n": "DC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     }
    ],
    "rtc": {
@@ -14895,7 +15007,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4503TAD",
+     "eos": "2027/10/01",
+     "eor": "",
+     "src": "S_GP4000_LINEUP|S_OC_SPEC",
+     "n": "原廠產品線頁未分地區；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，請向 Pro-face 確認"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "ended",
@@ -15104,15 +15224,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4601TAD",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "DC 電源"
+     "n": "DC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     },
     {
      "c": "PFXGP4601TAA",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "AC 電源"
+     "n": "AC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     },
     {
      "c": "PFXGP4601TADC",
@@ -15199,7 +15319,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4601TAA／PFXGP4601TAD",
+     "eos": "2027/10/01",
+     "eor": "",
+     "src": "S_GP4000_LINEUP|S_OC_SPEC",
+     "n": "原廠產品線頁未分地區；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，請向 Pro-face 確認"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "ended",
@@ -15268,15 +15396,15 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4601TMD",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "DC 電源"
+     "n": "DC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     },
     {
      "c": "PFXGP4601TMA",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "AC 電源"
+     "n": "AC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     }
    ],
    "rtc": {
@@ -15345,7 +15473,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4601TMA／PFXGP4601TMD",
+     "eos": "2027/10/01",
+     "eor": "",
+     "src": "S_GP4000_LINEUP|S_OC_SPEC",
+     "n": "原廠產品線頁未分地區；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，請向 Pro-face 確認"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "ended",
@@ -15539,9 +15675,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXGP4603TAD",
-     "src": "S_MAN_GP4000",
+     "src": "S_MAN_GP4000|S_GP4000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "DC 電源"
+     "n": "DC 電源；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，與產品線頁不同，報價前請向 Pro-face 確認"
     }
    ],
    "rtc": {
@@ -15610,7 +15746,15 @@ window.HMI_DATA = {
     "src": "S_CAB_FAQ",
     "n": "也可用 USB A 對 USB A 專用傳輸線 CA3-USBCB-01"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXGP4603TAD",
+     "eos": "2027/10/01",
+     "eor": "",
+     "src": "S_GP4000_LINEUP|S_OC_SPEC",
+     "n": "原廠產品線頁未分地區；英文規格頁另寫停售 2027/01/10、停修 2032/01/10，請向 Pro-face 確認"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "ended",
@@ -16079,9 +16223,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXST6200WADE",
-     "src": "S_MAN_ST6000",
+     "src": "S_MAN_ST6000|S_ST6000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "GP-Pro EX 版（PFXST6200WAD 為 BLUE 版，不能用 GP-Pro EX）"
+     "n": "GP-Pro EX 版（PFXST6200WAD 為 BLUE 版，不能用 GP-Pro EX）；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，報價前請向 Pro-face 確認"
     }
    ],
    "rtc": {
@@ -16149,8 +16293,8 @@ window.HMI_DATA = {
      "code": "PFXST6200WAD*／PFXST6200WADE*",
      "eos": "2028/12/15",
      "eor": "",
-     "src": "S_ST6000_LINEUP",
-     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+     "src": "S_ST6000_LINEUP|S_OC_SPEC",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，請向 Pro-face 確認"
     }
    ],
    "soft": {
@@ -16354,9 +16498,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXST6400WADE",
-     "src": "S_MAN_ST6000",
+     "src": "S_MAN_ST6000|S_ST6000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "GP-Pro EX 版（PFXST6400WAD 為 BLUE 版，不能用 GP-Pro EX）"
+     "n": "GP-Pro EX 版（PFXST6400WAD 為 BLUE 版，不能用 GP-Pro EX）；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，報價前請向 Pro-face 確認"
     }
    ],
    "rtc": {
@@ -16424,8 +16568,8 @@ window.HMI_DATA = {
      "code": "PFXST6400WAD*／PFXST6400WADE*",
      "eos": "2028/12/15",
      "eor": "",
-     "src": "S_ST6000_LINEUP",
-     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+     "src": "S_ST6000_LINEUP|S_OC_SPEC",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，請向 Pro-face 確認"
     }
    ],
    "soft": {
@@ -16494,14 +16638,14 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXST6500WADE",
-     "src": "S_MAN_ST6000",
+     "src": "S_MAN_ST6000|S_ST6000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "GP-Pro EX 版（PFXST6500WAD 為 BLUE 版，不能用 GP-Pro EX）"
+     "n": "GP-Pro EX 版（PFXST6500WAD 為 BLUE 版，不能用 GP-Pro EX）；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，報價前請向 Pro-face 確認"
     },
     {
      "c": "PFXST6500WADE01",
-     "src": "S_ST6000_EN",
-     "st": "現行",
+     "src": "S_ST6000_EN|S_ST6000_LINEUP",
+     "st": "已公告停售",
      "n": "DNV 船級認證版；原廠未寫 GP-Pro EX 對應機種，依尺寸推定"
     }
    ],
@@ -16570,8 +16714,8 @@ window.HMI_DATA = {
      "code": "PFXST6500WAD*／PFXST6500WADE*",
      "eos": "2028/12/15",
      "eor": "",
-     "src": "S_ST6000_LINEUP",
-     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+     "src": "S_ST6000_LINEUP|S_OC_SPEC",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，請向 Pro-face 確認"
     }
    ],
    "soft": {
@@ -16776,9 +16920,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXST6600WADE",
-     "src": "S_MAN_ST6000",
+     "src": "S_MAN_ST6000|S_ST6000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "GP-Pro EX 版（PFXST6600WAD 為 BLUE 版，不能用 GP-Pro EX）"
+     "n": "GP-Pro EX 版（PFXST6600WAD 為 BLUE 版，不能用 GP-Pro EX）；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，報價前請向 Pro-face 確認"
     }
    ],
    "rtc": {
@@ -16846,8 +16990,8 @@ window.HMI_DATA = {
      "code": "PFXST6600WAD*／PFXST6600WADE*",
      "eos": "2028/12/15",
      "eor": "",
-     "src": "S_ST6000_LINEUP",
-     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+     "src": "S_ST6000_LINEUP|S_OC_SPEC",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，請向 Pro-face 確認"
     }
    ],
    "soft": {
@@ -16916,8 +17060,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXST6600WADE01",
-     "src": "S_OC_SPEC",
-     "st": "現行",
+     "src": "S_OC_SPEC|S_ST6000_LINEUP",
+     "st": "已公告停售",
      "n": "GP-Pro EX 客製版（ATEX）"
     }
    ],
@@ -16981,8 +17125,15 @@ window.HMI_DATA = {
      "code": "PFXST6600WAD*／PFXST6600WADE*",
      "eos": "2028/12/15",
      "eor": "",
+     "src": "S_ST6000_LINEUP|S_OC_SPEC",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，請向 Pro-face 確認"
+    },
+    {
+     "code": "PFXST6600WADE01",
+     "eos": "2028/12/15",
+     "eor": "",
      "src": "S_ST6000_LINEUP",
-     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+     "n": "認證機種；歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
     }
    ],
    "soft": {
@@ -17051,9 +17202,9 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXST6700WADE",
-     "src": "S_MAN_ST6000",
+     "src": "S_MAN_ST6000|S_ST6000_LINEUP|S_OC_SPEC",
      "st": "已公告停售",
-     "n": "GP-Pro EX 版（PFXST6700WAD 為 BLUE 版，不能用 GP-Pro EX）"
+     "n": "GP-Pro EX 版（PFXST6700WAD 為 BLUE 版，不能用 GP-Pro EX）；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，報價前請向 Pro-face 確認"
     }
    ],
    "rtc": {
@@ -17121,8 +17272,8 @@ window.HMI_DATA = {
      "code": "PFXST6700WAD*／PFXST6700WADE*",
      "eos": "2028/12/15",
      "eor": "",
-     "src": "S_ST6000_LINEUP",
-     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+     "src": "S_ST6000_LINEUP|S_OC_SPEC",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；英文規格頁另寫停售 2026/11/25、停修 2031/11/25，與產品線頁不同，請向 Pro-face 確認"
     }
    ],
    "soft": {
@@ -17713,8 +17864,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSTM6200WADE",
-     "src": "S_MAN_STM6000",
-     "st": "現行",
+     "src": "S_MAN_STM6000|S_STM6000_LINEUP",
+     "st": "已公告停售",
      "n": "GP-Pro EX 版（PFXSTM6200WAD 為 BLUE 版）"
     }
    ],
@@ -17777,7 +17928,15 @@ window.HMI_DATA = {
     ],
     "src": "S_CAB_FAQ"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXSTM6200WADE",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_STM6000_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "yes",
@@ -17840,8 +17999,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXSTM6400WADE",
-     "src": "S_MAN_STM6000",
-     "st": "現行",
+     "src": "S_MAN_STM6000|S_STM6000_LINEUP",
+     "st": "已公告停售",
      "n": "GP-Pro EX 版（PFXSTM6400WAD 為 BLUE 版）"
     }
    ],
@@ -17904,7 +18063,15 @@ window.HMI_DATA = {
     ],
     "src": "S_CAB_FAQ"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXSTM6400WADE",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_STM6000_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "yes",
@@ -18227,8 +18394,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXET6400WAD",
-     "src": "S_MAN_ET6000",
-     "st": "現行"
+     "src": "S_MAN_ET6000|S_ET6000_LINEUP",
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -18290,7 +18457,15 @@ window.HMI_DATA = {
     ],
     "src": "S_CAB_FAQ"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXET6400WAD",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_ET6000_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "no",
@@ -18486,8 +18661,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXET6500WAD",
-     "src": "S_MAN_ET6000",
-     "st": "現行"
+     "src": "S_MAN_ET6000|S_ET6000_LINEUP",
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -18549,7 +18724,15 @@ window.HMI_DATA = {
     ],
     "src": "S_CAB_FAQ"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXET6500WAD",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_ET6000_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "no",
@@ -18745,8 +18928,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXET6600WAD",
-     "src": "S_MAN_ET6000",
-     "st": "現行"
+     "src": "S_MAN_ET6000|S_ET6000_LINEUP",
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -18808,7 +18991,15 @@ window.HMI_DATA = {
     ],
     "src": "S_CAB_FAQ"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXET6600WAD",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_ET6000_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "no",
@@ -18875,8 +19066,8 @@ window.HMI_DATA = {
    "oc": [
     {
      "c": "PFXET6700WAD",
-     "src": "S_MAN_ET6000",
-     "st": "現行"
+     "src": "S_MAN_ET6000|S_ET6000_LINEUP",
+     "st": "已公告停售"
     }
    ],
    "rtc": {
@@ -18938,7 +19129,15 @@ window.HMI_DATA = {
     ],
     "src": "S_CAB_FAQ"
    },
-   "discon": [],
+   "discon": [
+    {
+     "code": "PFXET6700WAD",
+     "eos": "2028/12/15",
+     "eor": "",
+     "src": "S_ET6000_LINEUP",
+     "n": "歐洲 2027/10/01 停售；台灣適用其他地區日期 2028/12/15；停修日期原廠未載"
+    }
+   ],
    "soft": {
     "blue": {
      "s": "no",
